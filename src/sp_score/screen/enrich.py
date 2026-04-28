@@ -1,6 +1,11 @@
 """
 LLM enrichment pass: takes scored rows from daily.py and adds rationale + final_action.
 
+.. deprecated::
+    Superseded by sp_enrich.py, which uses the full 5-component SP Score rubric.
+    This module is kept for backwards compatibility with run_universe.py imports.
+    Use ``python -m sp_score.screen.sp_enrich`` for new runs.
+
 Usage:
     python -m sp_score.screen.enrich HGV PFGC CMCSA
 """

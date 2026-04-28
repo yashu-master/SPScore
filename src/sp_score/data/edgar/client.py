@@ -1,3 +1,8 @@
+"""
+Async HTTP client for the SEC EDGAR REST API.
+
+Rate-limited to 10 req/s per SEC fair-access policy. Set SEC_EDGAR_USER_AGENT in .env.
+"""
 from __future__ import annotations
 
 import asyncio

@@ -1,3 +1,9 @@
+"""
+XBRL structured-data parser for EDGAR company-facts JSON.
+
+Extracts annual financial statement line items (revenue, EBIT, FCF, etc.)
+from the nested concept→unit→filings structure returned by the EDGAR API.
+"""
 from __future__ import annotations
 
 from typing import Any

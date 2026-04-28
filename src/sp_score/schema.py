@@ -1,3 +1,6 @@
+"""
+Shared data schemas and type aliases used across sp_score modules.
+"""
 from __future__ import annotations
 
 from datetime import datetime

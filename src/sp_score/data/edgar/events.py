@@ -1,3 +1,9 @@
+"""
+Change-event detector for EDGAR 8-K filings.
+
+Scans the 180-day 8-K history for items that signal a catalyst: leadership changes,
+M&A, restructurings, strategic reviews, and similar corporate actions.
+"""
 from __future__ import annotations
 
 import re

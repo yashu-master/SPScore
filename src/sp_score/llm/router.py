@@ -1,3 +1,9 @@
+"""
+LiteLLM router configuration.
+
+Builds a priority-ordered model list from available API keys. Falls back
+gracefully — if only one provider key exists, only that provider is used.
+"""
 from __future__ import annotations
 
 import os

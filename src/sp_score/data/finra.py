@@ -1,3 +1,9 @@
+"""
+FINRA short-interest fetcher.
+
+Pulls bi-monthly short-interest data from the FINRA OTC/equity API.
+Short interest as a % of float is used as a Misunderstanding signal.
+"""
 from __future__ import annotations
 
 import httpx

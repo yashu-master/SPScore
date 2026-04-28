@@ -1,3 +1,9 @@
+"""
+DuckDB persistence layer for factor scores and fundamental cache.
+
+Provides upsert-on-conflict writes and dated queries so that re-runs on the same
+asof_date overwrite stale rows rather than duplicating them.
+"""
 from __future__ import annotations
 
 from datetime import date

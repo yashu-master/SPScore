@@ -1,3 +1,9 @@
+"""
+Market price and valuation fetcher.
+
+Retrieves current price, market cap, and EV/EBITDA from a free quotes API.
+Used for the Stoic Point Fit (SPF) size check and valuation context.
+"""
 from __future__ import annotations
 
 import asyncio

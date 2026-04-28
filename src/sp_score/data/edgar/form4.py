@@ -1,3 +1,9 @@
+"""
+Form 4 insider-transaction fetcher.
+
+Detects cluster buying — multiple insiders purchasing shares within a 90-day window —
+which is used as a positive signal in the Misunderstanding pillar.
+"""
 from __future__ import annotations
 
 from datetime import date, timedelta

@@ -1,3 +1,9 @@
+"""
+8-K filing fetcher and item-level parser.
+
+Downloads recent 8-K filings for a CIK and extracts filed item codes
+(e.g., 1.01 = entry into material agreement, 5.02 = director/officer change).
+"""
 from __future__ import annotations
 
 import re

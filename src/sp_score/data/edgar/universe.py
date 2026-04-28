@@ -1,3 +1,8 @@
+"""
+Universe loader: resolves tickers to EDGAR CIKs using the SEC company-tickers JSON.
+
+Caches the mapping locally so repeated runs don't re-fetch.
+"""
 from __future__ import annotations
 
 import json

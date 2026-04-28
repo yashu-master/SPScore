@@ -1,3 +1,9 @@
+"""
+Quality factor computation: maps raw EDGAR financial ratios to a 0-25 point score.
+
+The seven sub-factors (ROIC, GP/Assets, FCF margin, gross margin, interest coverage,
+CFO/Assets, accruals, revenue CAGR) are each scored independently and summed.
+"""
 from __future__ import annotations
 
 import math

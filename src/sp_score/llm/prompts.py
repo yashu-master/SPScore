@@ -1,3 +1,9 @@
+"""
+Structured prompt templates for LLM sub-metric scoring.
+
+Each prompt requests a JSON response with numeric scores for a specific pillar
+(quality narrative, misunderstanding thesis, change event, Stoic fit).
+"""
 from __future__ import annotations
 
 import json

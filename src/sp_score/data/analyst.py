@@ -1,3 +1,9 @@
+"""
+Analyst estimate fetcher: coverage count, EPS dispersion, and price targets.
+
+Uses a free financial data API. Returns empty data gracefully if the API key
+is absent or the request fails so downstream scoring degrades instead of errors.
+"""
 from __future__ import annotations
 
 import os

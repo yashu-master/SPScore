@@ -1,3 +1,9 @@
+"""
+Exclusion rules for the Self-Knowledge pillar.
+
+Defines which SIC codes, complexity flags, and structural characteristics
+are hard disqualifiers regardless of quality or misunderstanding scores.
+"""
 from __future__ import annotations
 
 # SIC ranges → (start, end_inclusive, label)

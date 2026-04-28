@@ -1,3 +1,9 @@
+"""
+Ensemble LLM scorer.
+
+Fires the same structured prompt at up to three models concurrently and takes
+the median of numeric sub-scores to reduce single-model hallucination risk.
+"""
 from __future__ import annotations
 
 import asyncio

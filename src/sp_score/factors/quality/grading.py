@@ -1,3 +1,9 @@
+"""
+Quality grade assignment: converts raw factor values to peer-relative z-scores and letter grades.
+
+z-scores require a peer group of ≥ 5 tickers; single-ticker runs produce null z-scores
+and fall back to absolute thresholds in scoring.py.
+"""
 from __future__ import annotations
 
 import math

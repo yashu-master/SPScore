@@ -1,3 +1,9 @@
+"""
+Self-Knowledge factor computation.
+
+Produces a 0-1 score and exclusion flags for a given ticker. Exclusions (e.g., wrong
+sector, too young, too complex) hard-gate the name to REJECT regardless of other pillars.
+"""
 from __future__ import annotations
 
 import math

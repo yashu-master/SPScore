@@ -1,3 +1,9 @@
+"""
+Misunderstanding factor computation: quantitative signals that proxy for market mispricing.
+
+Signals: short interest %, analyst EPS dispersion, low analyst coverage, EV/EBITDA discount,
+insider cluster buying, activist 13-D presence, and 8-K change events (180d).
+"""
 from __future__ import annotations
 
 import math
