@@ -1,0 +1,1074 @@
+{
+  "_instructions": {
+    "ce_extra_tags": "Manually add event tags not auto-detected from 8-K. Options: spinoff_or_divestiture, new_ceo, post_activist, restatement",
+    "ce_llm_pts": "Change Event LLM sub-metrics (0-9): hidden value/SOTP=3, catalyst clock clarity=3, McKinsey restructuring evidence=3",
+    "q_llm_pts": "Quality LLM sub-metrics (0-6): moat source clarity=4, capital allocation track record=2",
+    "m_llm_pts": "Misunderstanding LLM sub-metrics (0-10): articulable expectations gap=6, narrative/fundamentals divergence=4",
+    "sk_llm_pts": "Self-Knowledge LLM sub-metrics (0-4): pre-mortem (3 loss paths articulable)=4",
+    "spf_llm_pts": "Stoic Point Fit LLM sub-metrics (0-6): name similarity to past SP longs=4, respected investor overlap=2",
+    "analyst_notes": "Free-text memo: event context, thesis, key risks, catalysts"
+  },
+  "EVLV": {
+    "ce_extra_tags": [
+      "post_activist"
+    ],
+    "ce_llm_pts": 7,
+    "q_llm_pts": 3,
+    "m_llm_pts": 6,
+    "sk_llm_pts": 2,
+    "spf_llm_pts": 4,
+    "analyst_notes": "Stoic Point filed SC 13D Jan 2024. Board reconstitution ongoing. SOTP value ~$8/share vs ~$3 current. Lock-up expiry forces index selling; activist overhang creates forced-seller dynamic. CEO search creates uncertainty / orphan coverage."
+  },
+  "OMDA": {
+    "llm_scores": {
+      "quality": 7,
+      "misunderstanding": 7,
+      "change_event": 7,
+      "self_knowledge": 8,
+      "stoic_fit": 7,
+      "red_flag_penalty": 4
+    },
+    "ce_extra_tags": [
+      "POST-IPO_OVERHANG_ABSORBED",
+      "CONSENSUS_GUIDE_SANDBAG",
+      "MATERIAL_WEAKNESS_OVERHANG",
+      "CIGNA_CONCENTRATION_RISK",
+      "RELATED_PARTY_REVENUE_CONCENTRATION",
+      "VC_OVERHANG_PASSIVE",
+      "NO_ACTIVIST"
+    ],
+    "key_change_event": "Omada's 2026 commercialization of GLP-1 Flex Care, GLP-1 prescribing, and Omada for Cholesterol should begin showing evidence in Q1 2026 results on May 7, 2026 and through FY2026 guidance updates.",
+    "why_misunderstood": "The stock is still framed as a post-IPO digital-health story with profitability skepticism, even though FY2025 showed 53% revenue growth, positive full-year adjusted EBITDA, Q4 GAAP profitability, and a net-cash balance sheet.",
+    "next_90_day_tests": [
+      "Q1 2026 results on May 7, 2026: revenue growth versus the $312-$322 million FY2026 guide and whether adjusted EBITDA remains positive.",
+      "Management commentary on employer demand, adoption, and monetization for GLP-1 Flex Care and GLP-1 prescribing.",
+      "Any disclosure or directional commentary on Omada for Cholesterol pipeline, Costco launch traction, and whether multi-condition attach rates improve."
+    ],
+    "key_risks": [
+      "Two Cigna-affiliated partners represented roughly 65% of FY2025 revenue, creating major customer/channel concentration risk.",
+      "GLP-1 support and prescribing could become crowded, commoditized, or constrained by payer, PBM, pharma, or employer coverage decisions.",
+      "The model depends on sustained member enrollment, engagement, and measurable clinical/cost outcomes; failure here could pressure renewals, pricing, and reported growth."
+    ],
+    "analyst_notes": "OMDA is a credible Stoic candidate but not a slam dunk. The attractive setup is a post-IPO digital-health name trading below its IPO price while the business is growing quickly, gross margins are expanding, debt has been repaid, and management is guiding to positive adjusted EBITDA in 2026. The change event is the 2026 launch cycle around GLP-1 Flex Care, GLP-1 prescribing, and Omada for Cholesterol, which could shift the narrative from 'unprofitable digital health' to 'scaled cardiometabolic platform with operating leverage.' The thesis is wrong if Q1/Q2 results show slowing member growth, weak GLP-1 or cholesterol adoption, deteriorating gross margin, or evidence that Cigna-related concentration limits true independent demand.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 1,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 0
+    },
+    "ce_deep_dive_notes": "The specific mispricing event for OMDA is management's deliberate guidance sandbagging: 2026 revenue guidance of $312\u2013$322M explicitly excludes contributions from GLP-1 prescribing, GLP-1 Flex Care, and the Cholesterol program \u2014 all launching in H1 2026 \u2014 meaning any adoption of these new tracks is pure upside to consensus. Forced/motivated sellers are largely spent: the IPO lock-up expired December 3, 2025 (180 days post-June 6 IPO), causing a ~26% stock decline through December, but the residual VC overhang (a16z at 6.1%, passive 13G) remains a mild technical headwind. The hard catalyst is the H1 2026 commercial launch of GLP-1 prescribing (announced November 2025), with Q1 2026 earnings (~May 2026) as the first data-point forcing price discovery on whether incremental ARPU from 150k+ GLP-1 members is materializing; a persistent material weakness in ICFR (since 2023) and 65% Cigna revenue concentration are counter-thesis risks that suppress institutional re-rating until remediated."
+  },
+  "ZVIA": {
+    "llm_scores": {
+      "quality": 4.5,
+      "misunderstanding": 6.5,
+      "change_event": 6.5,
+      "self_knowledge": 8.0,
+      "stoic_fit": 4.5,
+      "red_flag_penalty": 4.0
+    },
+    "ce_extra_tags": [],
+    "key_change_event": "Zevia's 2024 Productivity Initiative had restructuring charges complete by December 31, 2025, with expected annualized benefits of approximately $20 million and 2026 guidance for Adjusted EBITDA between a $1.0 million loss and $0.5 million positive.",
+    "why_misunderstood": "The market is likely still anchoring ZVIA to the busted 2021 IPO and chronically unprofitable niche beverage narrative, while the company has materially improved gross margin, selling expense efficiency, and Adjusted EBITDA losses.",
+    "next_90_day_tests": [
+      "Q1 2026 results should show whether Costco distribution gains that began in January 2026 translate into revenue growth without excessive gross margin dilution.",
+      "Track whether 2026 Adjusted EBITDA guidance remains near breakeven despite approximately $5 million of incremental aluminum tariff costs.",
+      "Check Walmart, Costco, grocery, and Amazon channel velocity versus Poppi and Olipop to confirm whether distribution gains are producing repeat purchase rather than just pipeline fill."
+    ],
+    "key_risks": [
+      "Zevia may remain a subscale challenger in modern soda, with weaker brand heat and shelf velocity versus Poppi, Olipop, and large CPG zero-sugar offerings.",
+      "The 2026 margin inflection could be offset by aluminum tariffs, promotional intensity, club-channel dilution, and reinvestment in marketing.",
+      "Shareholder overhang from CDPQ's continued 13D-reported selling could pressure the stock and signal limited conviction from a legacy holder."
+    ],
+    "analyst_notes": "ZVIA screens as a watchlist turnaround rather than a high-conviction Stoic fit. The real event is the completed Productivity Initiative and a 2026 path toward breakeven Adjusted EBITDA, supported by Walmart distribution, Costco expansion, and better selling expense efficiency. The misunderstanding is that investors may still see a busted IPO beverage story, while the financial profile has improved meaningfully. What proves the thesis wrong is if Q1/Q2 2026 distribution gains fail to convert into velocity, if promotional spend must rise to sustain growth, or if tariffs and club-channel mix prevent the company from reaching breakeven Adjusted EBITDA."
+  },
+  "NAVN": {
+    "llm_scores": {
+      "quality": 6,
+      "misunderstanding": 6,
+      "change_event": 7,
+      "self_knowledge": 8,
+      "stoic_fit": 5,
+      "red_flag_penalty": 6
+    },
+    "ce_extra_tags": [
+      "IPO_lockup_overhang",
+      "post_IPO_class_action",
+      "CFO_turnover",
+      "finance_org_churn",
+      "VC_and_founder_13G_holders",
+      "newly_public_software",
+      "travel_expense_payments_platform",
+      "AI_TandE_positioning"
+    ],
+    "key_change_event": "New CFO Aur\u00e9lien Nolf became effective March 2, 2026, and the company is now executing the January 2026 R&M brand retirement/customer migration while guiding FY27 revenue growth of ~24% and non-GAAP operating margin of ~7%.",
+    "why_misunderstood": "The stock is anchored to a broken/down-round IPO, AI-hype skepticism, CFO churn, and post-IPO disclosure litigation, while bulls argue the core business is showing revenue growth, GBV growth, gross-margin expansion, and early FCF inflection.",
+    "next_90_day_tests": [
+      "Q1 FY27 revenue lands within or above the $204M-$206M guide and maintains ~30% YoY growth without another sales-and-marketing surprise.",
+      "Management gives concrete evidence that R&M customer migration is not causing churn, including retention, adoption, or gross-margin commentary.",
+      "New CFO messaging improves confidence in sales efficiency, FCF durability, and GAAP-to-non-GAAP bridge quality."
+    ],
+    "key_risks": [
+      "Securities class-action and IPO disclosure overhang worsen or reveal deeper governance/control issues.",
+      "R&M customer migration disrupts high-touch customers, causing churn, lower adoption, or weaker enterprise bookings.",
+      "Growth depends on sustained high sales and marketing spend, weakening the margin-inflection thesis and making the business look less scalable."
+    ],
+    "analyst_notes": "NAVN has a real setup but is not yet a clean Stoic long: the business is scaling, FY26 revenue grew 31%, gross margin improved, and FY27 guidance points to positive non-GAAP operating income. The identifiable change event is the March 2026 CFO transition plus the R&M integration/margin program, which could reframe Navan from post-IPO travel-tech casualty to improving software-like platform. The market misunderstanding is plausible because the stock was damaged by IPO disappointment, CFO churn, and expense-spike litigation, but those issues are also legitimate red flags rather than purely stale narrative. What proves the thesis wrong is another quarter of elevated S&M with weak bookings conversion, R&M churn, worsening litigation/control issues, or failure to convert adjusted profitability into durable free cash flow.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 1,
+      "catalyst_clock_pts": 3,
+      "restructuring_pts": 1
+    },
+    "ce_deep_dive_notes": "Navan is a newly public AI-driven travel, expense, and payments platform whose October 2025 IPO at $25 was followed by a sharp stock drawdown after a 39% spike in sales and marketing expenses, widening losses, and the abrupt post-IPO resignation of its CFO. Large venture funds and the cofounder hold sizable passive 13G stakes, and approximately 36.9 million IPO shares come off 180-day lock-up on April 28, 2026, creating a clear overhang where insiders and VCs are natural motivated sellers. The hard lock-up expiry date, coupled with clustered IPO-securities class actions and ongoing earnings prints, sets up a defined 12\u201324 month window for price discovery as supply is absorbed and litigation and execution risks are repriced."
+  },
+  "MRLN": {
+    "llm_scores": {
+      "quality": 3,
+      "misunderstanding": 4,
+      "change_event": 6,
+      "self_knowledge": 4,
+      "stoic_fit": 2,
+      "red_flag_penalty": 8
+    },
+    "ce_extra_tags": [
+      "new_ceo"
+    ],
+    "key_change_event": "Merlin closed its business combination on March 16, 2026, began Nasdaq trading as MRLN on March 17, 2026, and appointed Mark Brunner as CRO on April 13, 2026 to convert defense and civil aviation autonomy opportunities over the next 12-24 months.",
+    "why_misunderstood": "The stock is anchored to a de-SPAC/AI-autonomy skepticism narrative, but there is some real defense-contract traction through the C-130J/USSOCOM program that could matter if it converts into scaled production revenue.",
+    "next_90_day_tests": [
+      "Watch for any update on initial customer deliveries under the C-130J/USSOCOM IDIQ contract and whether revenue conversion accelerates beyond 2025's $7.6M base.",
+      "Track whether Mark Brunner's CRO appointment leads to named government or civil aviation customer wins rather than non-binding teaming agreements.",
+      "Monitor S-1 effectiveness, registration/lock-up dynamics, warrant treatment, and post-de-SPAC selling pressure through the first public-company reporting cycle."
+    ],
+    "key_risks": [
+      "Certification and safety approval for takeoff-to-touchdown autonomous flight may take longer than expected or fail to materialize.",
+      "The company remains early-stage with no commercial operations to date, negative gross margin, large net losses, and high operating cash burn.",
+      "De-SPAC structure, warrants, lock-up expirations, and insider/PIPE overhang may pressure the stock even if technical milestones improve."
+    ],
+    "analyst_notes": "MRLN has an interesting defense-tech wedge through autonomous aviation and a named $105M USSOCOM contract ceiling, but it is not yet a proven quality compounder. The March 2026 de-SPAC and April 2026 CRO hire are real change events, yet the next proof point must be contract conversion, customer deliveries, and credible certification progress. The market may be overly dismissive because of SPAC/AI baggage, but much of the skepticism is economically justified by negative gross margins, large losses, and pre-commercial status. The thesis is wrong if the C-130J program fails to scale, certification slips materially, or public-company dilution/overhang overwhelms any operational progress."
+  },
+  "BFLY": {
+    "llm_scores": {
+      "quality": 6,
+      "misunderstanding": 7,
+      "change_event": 7,
+      "self_knowledge": 7,
+      "stoic_fit": 5,
+      "red_flag_penalty": 5
+    },
+    "ce_extra_tags": [
+      "founder_13D_overhang",
+      "vanguard_13G_zero",
+      "follow_on_offering_2025",
+      "lockup_expiry_2025Q2",
+      "multi_year_cost_restructure_170m",
+      "embedded_chip_licensing",
+      "homecare_chf_pilot",
+      "new_cfo_2025",
+      "spac_legacy_overhang"
+    ],
+    "key_change_event": "The specific catalyst is the November 2025 Midjourney Butterfly Embedded licensing/co-development agreement, with revenue contribution already visible in Q4 2025 and further validation expected through 2026 guidance, Q1 2026 results, and mid-2026 HomeCare commercialization milestones.",
+    "why_misunderstood": "The market still anchors BFLY to the 2021 de-SPAC, cash-burning handheld ultrasound hardware narrative, while the economic reality is starting to include higher-margin software, licensing, embedded semiconductor partnerships, and enterprise/government adoption.",
+    "next_90_day_tests": [
+      "Q1 2026 earnings on April 30, 2026: confirm whether revenue growth, cash burn, and FY2026 revenue guidance of $117M-$121M remain intact.",
+      "Track whether software and other services mix continues to rise from the 35.0% FY2025 level and whether adjusted gross margin stays near the Q4 2025 high-60s level without one-time licensing distortion.",
+      "Look for a named HomeCare commercial agreement by mid-2026 and any concrete customer/revenue disclosure tied to the FDA-cleared gestational-age AI tool."
+    ],
+    "key_risks": [
+      "The Midjourney partnership may prove one-off or non-core rather than evidence of a repeatable Butterfly Embedded licensing platform.",
+      "Core probe adoption could slow if hospitals and clinicians prefer incumbent ecosystems from GE, Philips, Clarius, or other medtech vendors.",
+      "Continued GAAP losses, inventory charges, founder selling, or dilution could prevent the market from underwriting the narrative reset."
+    ],
+    "analyst_notes": "BFLY is a watchlist-quality narrative reset, not a clean Stoic long yet. The bull case is that the company is moving from de-SPAC hardware story to a differentiated ultrasound-on-chip platform with higher-margin software, licensing, AI, and embedded semiconductor revenue. The dated change event is the November 2025 Midjourney agreement, supported by Q4 2025 revenue contribution and 2026 guidance, with HomeCare and FDA-cleared AI as secondary milestones. What proves this wrong is if Q1/Q2 2026 show that Q4 was licensing pull-forward, core probe growth is weak, software mix stalls, or cash burn re-accelerates.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 2,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 3
+    },
+    "ce_deep_dive_notes": "Butterfly's change event centers on a $170M multi-year cost-reduction and reorganization program plus a strategic pivot from SPAC-era device company to a higher-margin semiconductor/embedded and software platform under a refreshed leadership team. Forced or motivated sellers include the January 2025 follow-on equity raise and subsequent 90-day lock-up expiry, founder Jonathan Rothberg's 10b5-1-driven insider sales and Form 144 filing in late 2025, and Vanguard's March 2026 13G/A exit to 0% ownership after an internal realignment. The catalyst clock is driven by H1 2026 HomeCare commercialization milestones, continued high-margin revenue recognition from the Midjourney Embedded deal, and management's guided path toward cash-flow breakeven by 2027, all of which will be tested via 2026\u20132027 earnings prints and guidance updates."
+  },
+  "GO": {
+    "llm_scores": {
+      "quality": 6,
+      "misunderstanding": 7,
+      "change_event": 8,
+      "self_knowledge": 8,
+      "stoic_fit": 7,
+      "red_flag_penalty": 5
+    },
+    "ce_extra_tags": [
+      "CEO_CHANGE",
+      "CFO_CHANGE",
+      "DUAL_RESTRUCTURING",
+      "SPONSOR_EXIT_COMPLETE",
+      "SECURITIES_LITIGATION_OVERHANG",
+      "ANALYST_CONSENSUS_RESET",
+      "STORE_CLOSURE_OPTIMIZATION",
+      "INSIDER_SELLING_PATTERN"
+    ],
+    "key_change_event": "On March 2, 2026, GO's Board approved an Optimization Plan to close 36 underperforming stores and rationalize leases/operators, with fiscal 2026 results serving as the first proof point for restored profitability and cash flow.",
+    "why_misunderstood": "The stock is anchored to the narrative that Grocery Outlet is a broken growth retailer that expanded too quickly, while the potential bull case is that the core opportunistic sourcing and independent-operator model remains valuable after footprint cleanup and growth discipline.",
+    "next_90_day_tests": [
+      "Q1 2026 results: whether comps, gross margin, and adjusted EBITDA track within or above the new 2026 guide despite store closures and consumer pressure.",
+      "Management commentary on the 36-store closure process: timing, cash charges, lease exits/subleases, operator transitions, and whether incremental closures are needed.",
+      "Evidence that opportunistic mix and value perception are improving, including transaction growth, basket size stabilization, and commentary from IOs/store checks."
+    ],
+    "key_risks": [
+      "The Optimization Plan may reveal a deeper structural issue in non-core geographies rather than a discrete bad-store cohort.",
+      "Competitive pressure from Aldi, Walmart, dollar stores, clubs, and local grocers could limit traffic recovery and force price investment that caps margins.",
+      "Securities litigation, impairments, and repeated restructuring actions could keep the stock in a governance/credibility penalty box even if operations stabilize."
+    ],
+    "analyst_notes": "GO has a real change event: the March 2026 Optimization Plan closes 36 underperforming stores, rationalizes leases, and forces a more disciplined growth strategy under CEO Jason Potter. The bull case is not that grocery retail suddenly becomes high quality, but that the market is over-penalizing a reset while the core opportunistic sourcing and IO model remains differentiated and locally diligencable. What proves the thesis wrong is another round of closures, continued negative comps, failure to stabilize average transaction size, or margin pressure showing that the value proposition has deteriorated structurally rather than temporarily.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 1,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 3
+    },
+    "ce_deep_dive_notes": "GO has undergone a full leadership reset (CEO Oct 2024 \u2192 Feb 2025, CFO March 2024 \u2192 Jan 2025) following an overexpansion failure that triggered a $224.9M net loss in FY2025, $110M in long-lived asset impairments, and a Board-adopted Optimization Plan (March 2, 2026) to close 36 stores and exit 1 DC by end of FY2026. Forced sellers include: (1) class-action plaintiffs (August 2025\u2013March 2026 class period, lead plaintiff deadline May 15, 2026) whose settlement resolution will create a litigation-driven price discovery event; (2) residual institutional holders whose FY2026 guidance (flat-to-negative comps guided, EBITDA guide $227.5M midpoint vs $274M prior consensus) forces portfolio reassessment at each quarterly print. The hard catalyst is the Optimization Plan's FY2026 completion mandate \u2014 substantially all 36 closures, lease exits, and IO terminations must be executed by ~January 2027, creating a known turnaround validation or failure window; secondary catalyst is the securities fraud litigation timeline targeting a resolution within 18\u201324 months."
+  },
+  "ALKT": {
+    "llm_scores": {
+      "quality": 8,
+      "misunderstanding": 6,
+      "change_event": 7,
+      "self_knowledge": 8,
+      "stoic_fit": 7,
+      "red_flag_penalty": 3
+    },
+    "ce_extra_tags": [],
+    "key_change_event": "Alkami closed the MANTL acquisition in March 2025 and launched its integrated Digital Sales & Service Platform on April 14, 2026, making 2026 the key test year for cross-sell, ARR launches, and adjusted EBITDA margin expansion.",
+    "why_misunderstood": "The market may still anchor ALKT to the stale 2021 fintech/software IPO narrative of GAAP losses and long implementation cycles, while the economic reality is shifting toward scaled recurring revenue, positive FCF, and a broader platform post-MANTL.",
+    "next_90_day_tests": [
+      "Q1/Q2 2026 results should show whether FY26 guidance of $525.5M-$530.5M revenue and $93.5M-$97.5M adjusted EBITDA remains intact or moves higher.",
+      "Track whether full Digital Sales & Service Platform attach rates stay strong after 58% of 2H25 new Alkami digital banking customers reportedly selected the full platform.",
+      "Watch ARR launches, implementation backlog conversion, RPU growth, and registered user additions to confirm the MANTL/platform integration is creating revenue rather than just marketing narrative."
+    ],
+    "key_risks": [
+      "Long FI sales and implementation cycles could delay ARR conversion and make guidance harder to underwrite.",
+      "MANTL integration could underdeliver, especially if account-opening cross-sell does not translate into higher RPU or lower churn.",
+      "GAAP losses, high stock-based compensation, and the 2030 convertible notes create dilution and financial complexity if growth slows."
+    ],
+    "analyst_notes": "ALKT is a credible SP-style watchlist name, not an automatic buy. The quality is real: sticky, recurring vertical SaaS sold into banks and credit unions, with long contracts, high SaaS mix, user growth, and improving adjusted EBITDA. The change event is specific: the MANTL acquisition and April 2026 Digital Sales & Service Platform launch should make 2026 the prove-it year for cross-sell and margin expansion. The misunderstanding is that investors may still view it as an unprofitable 2021-era fintech IPO, while the business is becoming a scaled digital banking platform with positive FCF; the thesis is wrong if ARR launches slow, RPU stalls, MANTL attach disappoints, or adjusted EBITDA expansion proves one-time rather than structural."
+  },
+  "TTAN": {
+    "llm_scores": {
+      "quality": 8,
+      "misunderstanding": 6,
+      "change_event": 6,
+      "self_knowledge": 8,
+      "stoic_fit": 6,
+      "red_flag_penalty": 4
+    },
+    "ce_extra_tags": [],
+    "key_change_event": "FY27 execution inflection: ServiceTitan guided to $1.110B-$1.120B of revenue and $128M-$133M of non-GAAP operating income for the fiscal year ending January 31, 2027, while scaling Max after pilot results through capacity doubling in the March 2026 quarter and further expansion during FY27.",
+    "why_misunderstood": "The stock appears anchored to a busted high-growth IPO / GAAP-loss software narrative despite improving retention, platform gross margin, free cash flow, debt reduction, and a still-large vertical SaaS runway in underdigitized trades.",
+    "next_90_day_tests": [
+      "Q1 FY27 earnings: confirm revenue lands at or above the $255M-$257M guide while preserving non-GAAP operating income of $27M-$28M.",
+      "Check whether Max capacity expansion translates into disclosed customer adoption, attach-rate improvement, or stronger Pro / usage revenue commentary rather than generic AI messaging.",
+      "Track gross dollar retention above 95%, net dollar retention above 110%, and any evidence that contractor GTV growth is slowing below the revenue growth algorithm."
+    ],
+    "key_risks": [
+      "The market already understands the category-leader vertical SaaS story, limiting true narrative mispricing and making the setup more dependent on execution.",
+      "GAAP losses and stock-based compensation remain meaningful, so non-GAAP profitability may not translate into clean per-share value creation.",
+      "Competition from Jobber, Housecall Pro, BuildOps, FieldEdge, WorkWave, Salesforce/SAP field-service products, and internal contractor systems could pressure pricing or add-on adoption."
+    ],
+    "analyst_notes": "TTAN is a real quality asset: ServiceTitan is a category-leading vertical SaaS platform for the trades, with high retention, recurring subscription revenue, usage/FinTech monetization, and improving FCF/margins. The event is the FY27 operating inflection, specifically the revenue and non-GAAP operating income guide plus the Max capacity expansion after pilot results, but this is execution-driven rather than a hard corporate catalyst. The misunderstanding is that the stock is being treated like a broken post-IPO, GAAP-loss software name even though FY26 showed stronger cash generation and debt cleanup. The thesis is wrong if revenue decelerates without margin expansion, Max fails to show monetization evidence, retention weakens, or SBC dilution overwhelms FCF progress."
+  },
+  "WLTH": {
+    "llm_scores": {
+      "quality": 6.5,
+      "misunderstanding": 6.0,
+      "change_event": 6.5,
+      "self_knowledge": 7.5,
+      "stoic_fit": 5.5,
+      "red_flag_penalty": 4.5
+    },
+    "ce_extra_tags": [],
+    "key_change_event": "Post-IPO seasoning through FY27 monthly metrics and Q1 FY27 earnings, with lock-up expiration tied to the Q1 FY27 earnings release or 180 days after the December 11, 2025 final prospectus, plus a March 2026 $100M buyback authorization and 2026 product rollouts in Treasury Money Market Fund and Home Lending.",
+    "why_misunderstood": "The stock may be anchored to a stale robo-advisor/rate-sensitive cash-account narrative and a GAAP loss distorted by IPO-related SBC, while advisory assets, funded clients, adjusted EBITDA, and FCF remain strong.",
+    "next_90_day_tests": [
+      "Track April and May 2026 monthly metrics for platform assets, funded clients, and net deposits, especially whether March's $596M net deposits continues.",
+      "Assess Q1 FY27 earnings for adjusted EBITDA margin staying above management's above-40% guide and for cash management fee-rate pressure versus advisory asset growth.",
+      "Watch lock-up expiration and insider/VC selling behavior, and whether the $100M buyback is used to offset post-IPO supply pressure."
+    ],
+    "key_risks": [
+      "Cash management revenue remains the majority of revenue and could compress if rates fall or competitors force higher client yields.",
+      "GAAP profitability is noisy and burdened by stock-based compensation, creating dilution and possible investor skepticism.",
+      "Post-IPO lock-up expiration and registered equity awards could create significant share supply and pressure the stock."
+    ],
+    "analyst_notes": "WLTH is a credible but not obvious Stoic fit: a newly public fintech with strong asset-based revenue, high adjusted EBITDA margins, and FCF, but meaningful rate sensitivity and post-IPO technical overhang. The core event path is the next few months of monthly metrics and Q1 FY27 earnings, which should show whether cash-to-advisory cross-flows can offset lower cash deposit growth. The market may be over-anchored to GAAP losses and cash-account rate sensitivity, but the company needs to prove that advisory asset growth and new products can broaden the model. The thesis is wrong if platform assets/net deposits weaken, adjusted EBITDA margin falls materially below the above-40% guide, or lock-up selling overwhelms buyback support."
+  },
+  "ETOR": {
+    "llm_scores": {
+      "quality": 6.5,
+      "misunderstanding": 7.0,
+      "change_event": 6.5,
+      "self_knowledge": 7.0,
+      "stoic_fit": 6.0,
+      "red_flag_penalty": 4.5
+    },
+    "ce_extra_tags": [],
+    "key_change_event": "ETOR's April 2026 New York crypto launch, eToro App Store launch, Zengo acquisition agreement, and expanded $250M buyback create a 2026 proof window for whether the post-IPO narrative shifts from crypto-sensitive retail broker to diversified multi-asset investing platform.",
+    "why_misunderstood": "The stock is anchored to failed-2021/SPAC-era fintech baggage, post-IPO trading weakness, and crypto/regulatory overhang despite profitable growth, rising funded accounts, diversified net contribution, and ongoing capital returns.",
+    "next_90_day_tests": [
+      "Check March/April/May 2026 monthly metrics for funded-account growth, AUA, capital markets trades, crypto trades, invested amount per trade, and interest-earning assets.",
+      "Watch Q1 2026 earnings for whether net contribution and adjusted EBITDA margins hold despite lower crypto activity and IPO/public-company costs.",
+      "Track early evidence from New York crypto access, the eToro App Store, and Zengo integration: user adoption, incremental trading/wallet activity, and management commentary on monetization."
+    ],
+    "key_risks": [
+      "Revenue and net contribution remain exposed to retail trading volumes, crypto cycles, asset prices, spreads, and investor risk appetite.",
+      "Crypto custody, private-key security, and multi-jurisdiction regulatory oversight could create reputational, operational, or financial downside.",
+      "Governance and public-company execution risk remain elevated given dual-class structure, recent IPO status, and disclosed need to upgrade public-company finance and control systems."
+    ],
+    "analyst_notes": "ETOR is a plausible but not obvious Stoic candidate: the company is profitable, growing funded accounts, and has a differentiated social/multi-asset platform, but monetization is still more cyclical than a high-quality recurring revenue business. The best bull case is that the market is over-penalizing it as a crypto/retail trading IPO while 2026 data proves durable AUA, funded-account growth, non-crypto contribution, and buyback-supported earnings power. The specific event window is the 2026 product/regulatory reset: New York crypto launch, App Store launch, Zengo acquisition, monthly metrics, and Q1/Q2 earnings. The thesis is wrong if crypto weakness, lower trade size, customer acquisition costs, or regulatory friction cause net contribution and margins to roll over rather than normalize upward."
+  },
+  "ALIT": {
+    "llm_scores": {
+      "quality": 6,
+      "misunderstanding": 7,
+      "change_event": 8,
+      "self_knowledge": 7,
+      "stoic_fit": 7,
+      "red_flag_penalty": 6
+    },
+    "ce_extra_tags": [
+      "TRIPLE_C_SUITE_RESET",
+      "ACTIVIST_EXIT_OVERHANG",
+      "STRUCTURAL_SELLER_CANNAE",
+      "NYSE_DELISTING_RISK",
+      "SECURITIES_CLASS_ACTION_PENDING",
+      "GOODWILL_IMPAIRMENT_SERIES",
+      "DIVIDEND_ELIMINATED",
+      "NEAR_TERM_CATALYST_Q1_MAY5",
+      "DEEP_DISCOUNT_FCF"
+    ],
+    "key_change_event": "Rohit Verma became CEO on January 1, 2026 after the July 2024 Payroll & Professional Services divestiture, Starboard cooperation agreement, board refresh, and February 2026 capital allocation reset toward deleveraging and buybacks.",
+    "why_misunderstood": "The market is anchoring ALIT to a failed de-SPAC / levered HCM services narrative, potentially missing that the remaining company is now a more focused benefits-administration platform with 93% recurring revenue and meaningful FCF, though revenue stabilization is not yet proven.",
+    "next_90_day_tests": [
+      "Q1 2026 revenue and recurring revenue: confirm whether the expected high-single-digit Q1 revenue decline is temporary or the start of another reset.",
+      "New CEO commentary: look for specific actions on client retention, sales execution, service quality, and capital allocation rather than generic platform or AI language.",
+      "Balance sheet and listing-risk update: track debt paydown, revolver availability, buyback activity, TRA cash payments, and any NYSE minimum-price compliance disclosures."
+    ],
+    "key_risks": [
+      "Revenue continues to decline because client losses and weak project activity outweigh productivity savings and new bookings.",
+      "Large goodwill impairment, sub-$1 stock price, TRA obligations, and de-SPAC governance complexity prevent any clean re-rating.",
+      "The new CEO / activist / divestiture catalyst fails to produce measurable operating improvement, leaving the thesis dependent mainly on multiple expansion."
+    ],
+    "analyst_notes": "ALIT has a legitimate Stoic-style event stack: divestiture, activist involvement, board refresh, new CEO, and capital allocation reset. The bullish case is that the market is over-penalizing a messy de-SPAC while the remaining benefits platform has high recurring revenue, scale with large enterprise clients, and enough FCF to delever. The problem is that the facts still show declining revenue, a $3.1B goodwill impairment, sub-$1 equity value distress, and material debt / TRA complexity. This should be treated as a watchlist/reject until Q1-Q2 2026 proves recurring revenue stabilization and credible CEO-led operating improvement.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 1,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 2
+    },
+    "ce_deep_dive_notes": "The specific event is a complete C-suite reset (new CEO Rohit Verma effective Jan 1, 2026; two consecutive Interim CFOs with the permanent seat still vacant as of April 2026) following Starboard Value's full exit (Dec 3, 2025) after its activist campaign produced a $1.2B divestiture and 15-month restructuring program \u2014 neither of which prevented a 90%+ stock decline from peak. Forced sellers include: (1) Cannae Holdings (~46M shares, periodic liquidation to fund its own operations, already sold 12M shares in Dec 2024); (2) pt-lawsuit institutional rotation away from a stock now facing securities class action litigation (class period Nov 2024\u2013Feb 2026, lead plaintiff deadline May 15, 2026). The hard catalyst clock has two legs: Q1 2026 earnings on May 5, 2026 \u2014 where Verma explicitly committed to providing updated guidance and a business outlook \u2014 and an NYSE compliance deadline of September 24, 2026 with an intervening annual meeting reverse stock split vote expected June\u2013July 2026, creating a binary listing resolution."
+  },
+  "RSKD": {
+    "llm_scores": {
+      "quality": 7,
+      "misunderstanding": 7,
+      "change_event": 6,
+      "self_knowledge": 8,
+      "stoic_fit": 7,
+      "red_flag_penalty": 3
+    },
+    "ce_extra_tags": [],
+    "key_change_event": "Riskified's 2025-2026 profitability inflection, marked by first Q4 2025 GAAP profitability, 2026 revenue guidance of $372-$384 million, and a March 2026 incremental $75 million buyback authorization, should be tested over the next 12-24 months.",
+    "why_misunderstood": "The market appears anchored to Riskified's 2021 IPO/unprofitable-growth software narrative, while the company is now producing positive FCF, repurchasing shares, and showing evidence of model-driven gross profit and EBITDA improvement.",
+    "next_90_day_tests": [
+      "Q1 2026 results on May 13, 2026: confirm revenue growth is tracking toward $372-$384 million guidance and that Q4 strength was not just seasonal pull-forward.",
+      "Check whether gross profit margin and CTB ratio improve or deteriorate as newer Money Transfer/Payments, Tickets & Travel, and Latin America merchants ramp.",
+      "Track buyback execution and share count reduction after the March 2026 $75 million incremental authorization clears required Israeli procedures."
+    ],
+    "key_risks": [
+      "Chargeback/fraud model miss: if AI decisioning approves too much fraudulent GMV, Riskified absorbs the loss through merchant credits and gross margins can compress quickly.",
+      "Growth remains too slow: 2026 guidance implies only modest acceleration, so the stock may not re-rate if investors view RSKD as a low-growth fraud vendor rather than a compounding risk-intelligence platform.",
+      "Governance/disclosure overhang: dual-class voting, foreign private issuer status, and Israeli corporate-law constraints reduce clean governance optionality and may keep some investors away."
+    ],
+    "analyst_notes": "RSKD is a credible Stoic candidate but not a top-decile one: the business has a real data/merchant-network advantage in ecommerce fraud decisioning, and the market may still view it through the lens of a broken 2021 IPO software story. The change event is a profitability and capital-return inflection rather than a discrete spin, CEO change, or restructuring, which caps the CE score. The most important proof points are sustained 2026 revenue acceleration, stable or improving CTB/gross margin as new verticals ramp, and continued share count reduction. The thesis is wrong if new merchant growth brings structurally higher chargebacks, if revenue stays mid-single-digit, or if the Q4 2025 profitability was a seasonal high-water mark rather than a run-rate reset."
+  },
+  "XPOF": {
+    "llm_scores": {
+      "quality": 6,
+      "misunderstanding": 7,
+      "change_event": 9,
+      "self_knowledge": 8,
+      "stoic_fit": 6,
+      "red_flag_penalty": 7
+    },
+    "ce_extra_tags": [
+      "activist_13D",
+      "formal_strategic_review",
+      "sotp_documented",
+      "ceo_change",
+      "cfo_change",
+      "accounting_restatement",
+      "motivated_sellers",
+      "divestiture_portfolio_simplification",
+      "franchise_asset_mispricing",
+      "FTC_settlement"
+    ],
+    "key_change_event": "On April 6, 2026, Xponential Fitness initiated a strategic alternatives review, including a possible sale, merger, or other transaction, after Voss Capital's March 4, 2026 13D urged the board to pursue a sale process.",
+    "why_misunderstood": "The market is anchored to XPOF as a levered, legally overhung, multi-brand franchise roll-up, while the activist case argues Club Pilates alone may be a high-quality franchise asset worth more than the current enterprise value.",
+    "next_90_day_tests": [
+      "Q1 2026 results on May 7: check North America same-store sales, Club Pilates trends, net studio openings, and whether FY26 guidance is maintained.",
+      "Monitor strategic alternatives process signals: advisor updates, buyer leaks, board changes, or language indicating a serious sale process versus a defensive review.",
+      "Track legal and cash-flow cleanup: FTC settlement payment schedule, franchisee settlement payments, interest expense, and whether operating cash flow can cover cash obligations."
+    ],
+    "key_risks": [
+      "Leverage is structurally high, with $525 million of long-term debt against FY25 adjusted EBITDA of $111.8 million and FY26 adjusted EBITDA guidance of $100 million to $110 million.",
+      "Franchisee/regulatory overhang may not be fully resolved despite settlements, and weak franchisee economics would impair both unit growth and buyer interest.",
+      "The SOTP thesis may require a sale or brand-level transaction; if no buyer emerges, the standalone public-company path still faces declining guided revenue, slower studio openings, and limited levered FCF."
+    ],
+    "analyst_notes": "XPOF has a real change event: a formal strategic alternatives review announced April 6, 2026 after Voss Capital's 13D pushed for a sale. The core thesis is that Club Pilates is a higher-quality, category-leading franchise royalty stream hidden inside a troubled, levered, multi-brand public structure. The misunderstanding is credible, but this is not a clean long because legal settlements, past restatements, management turnover, and leverage create a red-flag stack that should force discipline. What proves the thesis wrong is weak Club Pilates same-store sales, franchisee dissatisfaction, lack of credible buyer interest, or FY26 guidance deterioration.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 3,
+      "catalyst_clock_pts": 3,
+      "restructuring_pts": 2
+    },
+    "ce_deep_dive_notes": "The specific mispricing event is Voss Capital's March 4, 2026 13D filing establishing that Club Pilates (1,414 studios, $102M standalone 2024 EBITDA, >$1.1B North American system-wide sales) exceeds the company's entire enterprise value (~$594M at filing), while the remaining four brands are implicitly valued at negative by the market. Forced/motivated sellers include institutions that capitalized on a broken growth thesis following the March 2025 FY2023 restatement (MSD Partners -55%, D.E. Shaw -55%, Redwood Capital fully exited), plus the overhang of founder Anthony Geisler's >19% undistributed equity and the public company cost/leverage trap Voss identified. The hard catalyst with known timing is the Board-initiated formal strategic alternatives process (announced April 6, 2026, Jefferies LLC engaged), which historically resolves within 6\u201312 months \u2014 framing a Q4 2026 / Q1 2027 transaction decision window."
+  },
+  "OWLT": {
+    "llm_scores": {
+      "quality": 5.5,
+      "misunderstanding": 6.0,
+      "change_event": 7.0,
+      "self_knowledge": 6.5,
+      "stoic_fit": 4.0,
+      "red_flag_penalty": 6.0
+    },
+    "ce_extra_tags": [
+      "activist-13D-sponsors",
+      "concentrated-ownership",
+      "equity-overhang-resale-shelf",
+      "serial-equity-raises-2024-2025",
+      "founder-ceo-return-2026",
+      "fda-cleared-medical-devices",
+      "subscription-pivot-owlet360",
+      "ai-data-platform-optionality",
+      "multi-year-cost-restructuring",
+      "debt-refinancing-2024",
+      "warrant-exchange-2025"
+    ],
+    "key_change_event": "Co-founder Kurt Workman returned as CEO effective April 6, 2026, with Q1 2026 results due May 7, 2026 and management already indicating revenue should be at the high end of prior Q1 guidance.",
+    "why_misunderstood": "The market is likely anchored to OWLT as a failed 2021 de-SPAC consumer baby-monitor hardware story, while the company is trying to reframe around FDA-cleared pediatric monitoring, Owlet360 subscriptions, DME reimbursement, and employer-benefit distribution.",
+    "next_90_day_tests": [
+      "May 7, 2026 Q1 results: confirm revenue at the high end of $20-21M guidance, gross margin near 50-52%, and no deterioration in full-year 2026 revenue or adjusted EBITDA guidance.",
+      "Track whether Kurt Workman provides a credible CEO-reset plan with measurable priorities around Owlet360 subscribers, BabySat DME reimbursement, retail sell-through, and cost discipline.",
+      "Look for evidence that new channels such as PromptCare, 1 Natural Way, and Owlet for Orgs convert into revenue rather than press-release partnerships."
+    ],
+    "key_risks": [
+      "Red flag penalty is above 5: unresolved de-SPAC/governance/litigation baggage and sudden CEO transition make this a reject for Stoic despite a visible catalyst.",
+      "Retail/customer concentration is severe, with the three largest customers representing 66.5% of FY2025 revenue and the largest customer representing 44%.",
+      "The thesis may depend on unproven subscription, DME reimbursement, and employer-benefit channels while the core business remains exposed to tariffs, consumer demand, inventory cycles, and medical-device compliance."
+    ],
+    "analyst_notes": "OWLT has a real change event: Kurt Workman returned as CEO on April 6, 2026, and Q1 results on May 7, 2026 will quickly test whether the reset has substance. The bull case is that the market is still treating Owlet like a busted baby-monitor de-SPAC, while FDA-cleared Dream Sock, BabySat reimbursement channels, Owlet360, and employer-benefit distribution could support a more durable pediatric health platform narrative. The issue is that this is not a clean Stoic-style quality compounder: customer concentration, legal/governance baggage, abrupt CEO change, and microcap fragility are too material. Prove-me-wrong evidence would be sustained 20%+ growth, stable 50%+ gross margins despite tariffs, positive adjusted EBITDA, rising subscription attach, and real DME/employer-channel revenue.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 2,
+      "catalyst_clock_pts": 1,
+      "restructuring_pts": 2
+    },
+    "ce_deep_dive_notes": "Mispricing stems from Owlet transitioning from a single-product, FDA-overhang baby monitor story into a diversified pediatric health platform with FDA-cleared devices, a growing subscription base, and a unique infant data/AI asset while still trading at a modest revenue multiple. Forced or motivated sellers include large venture/PIPE holders and other registered holders whose 9.6M shares have just been freed for resale via the March 2026 S-3 shelf, alongside a pattern of ongoing insider selling. The main catalysts are soft but proximate: quarterly delivery against 2026 revenue/EBITDA guidance under returning founder-CEO Kurt Workman, continued subscription and clinical channel ramp over the next 12\u201324 months, and potential activist actions from sizable 13D owners, rather than a single dated spin-off or lock-up expiry."
+  },
+  "GDYN": {
+    "llm_scores": {
+      "quality": 5,
+      "misunderstanding": 6,
+      "change_event": 6,
+      "self_knowledge": 8,
+      "stoic_fit": 5,
+      "red_flag_penalty": 4
+    },
+    "ce_extra_tags": [],
+    "key_change_event": "On February 11, 2026, Grid Dynamics announced preferred-vendor status with a top-tier hyperscaler after a two-year vendor consolidation process, with the 2026-2027 test being whether that status converts into faster AI/hyperscaler-channel revenue growth and margin recovery.",
+    "why_misunderstood": "The stock appears anchored to a stale small-cap de-SPAC / IT services / AI-consulting-hype narrative, despite net cash, positive operating cash flow, disclosed AI revenue growth, and a potentially meaningful hyperscaler channel catalyst.",
+    "next_90_day_tests": [
+      "Q1 2026 results on April 30, 2026: does revenue beat the $103-$104 million guide and does non-GAAP EBITDA exceed the $12-$13 million range?",
+      "Evidence that the preferred-vendor hyperscaler relationship is producing incremental pipeline, named wins, or accelerating TMT / AI revenue rather than remaining a press-release catalyst.",
+      "Gross margin and utilization: confirm whether Q4 2025 non-GAAP gross margin pressure stabilizes or worsens as headcount grows into slower guided revenue."
+    ],
+    "key_risks": [
+      "Revenue concentration remains high, with top-10 customers representing 57.7% of 2025 revenue and one customer at 15.4%.",
+      "Most revenue is time-and-material and short-term/cancellable, making growth and margins vulnerable to customer budget cuts and utilization swings.",
+      "The AI narrative may not translate into durable growth: Q1 2026 guidance implies a sequential decline and FY26 midpoint revenue growth of only 9.3%."
+    ],
+    "analyst_notes": "GDYN is an underwriteable, cash-rich small-cap technology services company with a real but not obviously moated enterprise AI/platform engineering capability. The concrete change event is the February 2026 preferred-vendor status with a top-tier hyperscaler, alongside a $50 million buyback authorization announced in October 2025. The market may be over-anchored to de-SPAC baggage, IT services cyclicality, and AI consulting skepticism, but the burden of proof is high because margins compressed in 2025 and FY26 guidance is not yet inflecting. The thesis is wrong if Q1/Q2 results show no hyperscaler-driven acceleration, AI revenue remains concentrated in existing top customers, or gross margin/utilization deteriorates further."
+  },
+  "BETR": {
+    "llm_scores": {
+      "quality": 3,
+      "misunderstanding": 5,
+      "change_event": 8,
+      "self_knowledge": 7,
+      "stoic_fit": 3,
+      "red_flag_penalty": 8
+    },
+    "ce_extra_tags": [
+      "asset_sale_pending",
+      "new_CFO_installed",
+      "balance_sheet_restructuring",
+      "b2b_platform_pivot",
+      "softbank_overhang_cleared",
+      "analyst_coverage_thin",
+      "equity_dilution_risk",
+      "insider_net_buy_recent"
+    ],
+    "key_change_event": "BETR is targeting Adjusted EBITDA breakeven by the end of Q3 2026, supported by $25M of annualized cost reductions beginning Q2 2026, Q1 2026 results on May 7, 2026, and an active sale process for its U.K.-based bank.",
+    "why_misunderstood": "The stock is anchored to the failed Better.com de-SPAC / controversial founder / mortgage-cycle casualty narrative, while bulls argue the Tinman partner platform and cost actions could turn BETR into a more scalable AI-native mortgage platform.",
+    "next_90_day_tests": [
+      "Q1 2026 results on May 7: verify funded loan volume, gain-on-sale margin, cash burn, and whether revenue conversion matches the $1.64B preliminary volume disclosure.",
+      "Track evidence that the $25M annualized cost-reduction plan is flowing through operating expenses beginning in Q2 2026 without impairing partner-channel growth.",
+      "Monitor updates on the U.K.-based bank sale process, ATM termination after the public offering, and management's claim that no further equity capital is needed for the foreseeable future."
+    ],
+    "key_risks": [
+      "The Tinman AI narrative may prove to be cyclical mortgage-volume recovery rather than a durable structural cost or distribution advantage.",
+      "Persistent GAAP losses and negative Adjusted EBITDA could force additional dilution despite the recent public offering and stated ATM termination.",
+      "Governance and de-SPAC baggage, founder controversy, multi-class shares, and extreme stock volatility may keep institutional investors away even if operating metrics improve."
+    ],
+    "analyst_notes": "BETR has a real catalyst path: Q1 2026 results, $25M of cost reductions starting Q2, a targeted Adjusted EBITDA breakeven by end of Q3 2026, and a U.K. bank divestiture process. The misunderstanding is plausible because investors may still view the company through the 2021-2023 Better.com/SPAC/CEO controversy rather than the emerging Tinman partner-channel story. However, quality is still unproven: the business remains mortgage-origination exposed, small-share, loss-making, and dependent on warehouse funding and capital markets. This becomes more interesting only if BETR proves positive unit economics and cash burn improvement without further dilution; failure to show Q2/Q3 expense leverage or partner-volume conversion would break the thesis.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 2,
+      "catalyst_clock_pts": 3,
+      "restructuring_pts": 3
+    },
+    "ce_deep_dive_notes": "The specific mispricing event is a dual transformation: (1) Birmingham Bank (UK) classified held-for-sale effective Q1 2026 with investment bank retained and advanced buyer negotiations underway, unlocking incremental cash proceeds and removing a capital-consuming non-core asset; (2) the Tinman AI Platform B2B licensing channel \u2014 generating $646M in Q4 2025 volume at SaaS-level margins \u2014 is embedded inside a company priced as a DTC mortgage originator, creating a segment-level SOTP gap consensus is not pricing. Motivated sellers include legacy SPAC sponsors (Novator Cal and Livenandro Holdings sold ~$7.8M in May 2025) and continuous ATM dilution overhang (now terminated post-April offering), which forced price-insensitive selling and depressed valuation; the ATM termination removes a recurring technical headwind. The hard catalyst clock runs to: Q3 2026 Adj. EBITDA breakeven (publicly reiterated), UK bank sale close (H1/H2 2026, advanced negotiations confirmed), and Q1 2026 earnings on May 7, 2026 \u2014 the first earnings under the new CFO/COO regime with $25M annualized cost target already in effect."
+  },
+  "LPTH": {
+    "llm_scores": {
+      "quality": 6,
+      "misunderstanding": 7,
+      "change_event": 8,
+      "self_knowledge": 7,
+      "stoic_fit": 6,
+      "red_flag_penalty": 4
+    },
+    "ce_extra_tags": [
+      "activist_overhang",
+      "lock_up_expiry_passed",
+      "structured_investor_monetization",
+      "defense_program_binary",
+      "acquisition_earnout_masking_ebitda",
+      "nrl_ip_license",
+      "coverage_expanding",
+      "serial_acquirer"
+    ],
+    "key_change_event": "Conversion of the $97.8M order backlog, with roughly 70% scheduled for calendar 2026 shipment, alongside G5 and AMI integration into a vertically integrated IR camera and chalcogenide glass platform.",
+    "why_misunderstood": "The stale narrative is that LPTH is a tiny, inconsistent optical-components manufacturer with China/visible-optics exposure, while the business is shifting toward U.S./allied defense infrared cameras, BlackDiamond germanium-free optics, and program-of-record backlog.",
+    "next_90_day_tests": [
+      "Next earnings: confirm backlog remains near or above current levels and that CY2026 scheduled shipments are converting into recognized revenue without major delays.",
+      "Track gross margin and adjusted EBITDA: evidence of sustained margin expansion would validate the move from components into higher-value camera systems.",
+      "Monitor new defense orders and customer concentration: look for additional named or clearly described program wins beyond the existing G5-related backlog."
+    ],
+    "key_risks": [
+      "Backlog conversion slips because defense customer delivery schedules, qualification, or production ramp timing move to the right.",
+      "G5 and AMI integration fails to produce durable margin improvement, leaving LPTH as a high-growth but still cash-consuming microcap.",
+      "Equity dilution and acquisition-related accounting obscure true economics and reduce per-share upside even if revenue grows."
+    ],
+    "analyst_notes": "LPTH has a real change event: the company is attempting to convert a step-change backlog into 2026 revenue while integrating G5 Infrared and AMI to become a vertically integrated infrared camera and optics supplier. The misunderstanding is credible because legacy LPTH looked like a small inconsistent components company, but current orders, BlackDiamond, and NDAA supply-chain positioning suggest a more strategic defense-facing business. The stock is not a clean Stoic compounder yet because normalized FCF, recurring revenue quality, and post-acquisition margins are still unproven. The thesis is wrong if backlog conversion disappoints, gross margin fails to improve, or new orders do not replenish the 2026 shipment base.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 1,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 1
+    },
+    "ce_deep_dive_notes": "The specific event is North Run Strategic Opportunities Fund I (18.9% stake at peak, ~16.2% as of March 2026) systematically monetizing a $2.15 preferred conversion / $2.58 warrant cost basis against a $11\u201313 stock \u2014 having sold ~$26\u201327M across January\u2013March 2026 with residual ~3.28M shares plus remaining Series G preferred still to convert, creating a persistent but finite overhang that expires as preferred is converted and distributed over the next 2\u20134 quarters. The forced/motivated sellers are North Run (structured fund with a finite fund life and massive gain), downstream by the March 13, 2026 lock-up expiry on 45.5M shares from the December 2025 $69.1M offering. The hard catalyst forcing price discovery within 12\u201318 months is the binary NGSRI (Lockheed Martin Next Generation Short Range Infrared) LRIP decision expected in the near term."
+  },
+  "CSHR": {
+    "llm_scores": {
+      "quality": 7,
+      "misunderstanding": 7,
+      "change_event": 8,
+      "self_knowledge": 5,
+      "stoic_fit": 6,
+      "red_flag_penalty": 6
+    },
+    "ce_extra_tags": [
+      "SPAC_de_listing_re_listing",
+      "zero_sell_side_coverage",
+      "sponsor_lockup_overhang",
+      "PIPE_motivated_seller",
+      "post_listing_13D_13G_cluster",
+      "segment_SOTP_obscured_by_Principal_Investments_losses",
+      "auditor_change_post_SPAC",
+      "exec_departure_Head_of_AssetMgmt_Apr2025",
+      "new_board_avg_tenure_under_1yr",
+      "warrant_dilution_overhang_CSHRW_11.50"
+    ],
+    "key_change_event": "CoinShares completed its Nasdaq listing via the Vine Hill business combination on April 1, 2026, creating a 12-24 month catalyst window around U.S. investor visibility, sell-side coverage, and U.S. product expansion.",
+    "why_misunderstood": "The stock is likely anchored to a crypto-beta/de-SPAC narrative rather than being viewed as a profitable, regulated European digital-asset manager with recurring fee income and EMEA category leadership.",
+    "next_90_day_tests": [
+      "Review the 2025 annual report expected April 30, 2026 for restatement magnitude, clean audit language, segment profitability, and balance-sheet quality.",
+      "Track whether post-Nasdaq liquidity, sell-side initiation, and institutional ownership improve enough to validate the listing-arbitrage thesis.",
+      "Monitor monthly/quarterly AUM flows, especially CoinShares Physical net inflows versus continued XBT Provider outflows, to see whether product mix is improving independent of crypto price beta."
+    ],
+    "key_risks": [
+      "Restatement/accounting complexity undermines confidence in reported profitability and makes the story harder for a small team to underwrite.",
+      "Revenue and AUM remain highly sensitive to Bitcoin, Ethereum, and broader digital-asset price movements, which can overwhelm company-specific execution.",
+      "SPAC/de-SPAC structure, warrants, lock-ups, shareholder rotation, and possible selling pressure may keep the stock optically cheap for longer."
+    ],
+    "analyst_notes": "CSHR has an unusually clear change event: the April 1, 2026 Nasdaq listing after the Vine Hill combination, which could reset the investor base and improve coverage. The core positive is that CoinShares is not a concept-stage crypto story; it has real EMEA digital-asset ETP leadership, a broad product suite, and a recurring fee-based asset-management model. The misunderstanding is that investors may over-anchor to crypto volatility and de-SPAC baggage, while missing a profitable regulated asset manager with a U.S. expansion option. However, the disclosed financial restatements, crypto beta, and transaction complexity are serious enough that this screens as a reject for Stoic unless the annual report is clean, flows remain positive, and post-listing governance/reporting quality improves quickly.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 2,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 0
+    },
+    "ce_deep_dive_notes": "The specific event is CoinShares' April 1, 2026 Nasdaq re-listing via a $1.2B SPAC merger with Vine Hill Capital (VCIC), which creates a classic post-de-SPAC overhang: Vine Hill Capital Sponsor I LLC holds near-zero-cost-basis founder shares subject to a ~6-month lock-up expiring approximately September\u2013October 2026, and the PIPE investor (~6.56M shares at ~$7.47 effective cost) is a motivated seller above current pces ($5.37); combined with outstanding CSHRW warrants at $11.50/share, these represent layered forced-seller dynamics. The hard catalyst is the sponsor lock-up expiry (est. Sep\u2013Oct 2026) and the first US analyst coverage initiations (within 3\u20136 months), which together could force price discovery on a business whose Asset Management segment generated \u00a387.2M in fees on $6B+ AUM in 2024 \u2014 a segment currently lumped with volatile Principal Investments losses and receiving zero sell-side SOTP analysis."
+  },
+  "EXFY": {
+    "llm_scores": {
+      "quality": 4,
+      "misunderstanding": 6,
+      "change_event": 6,
+      "self_knowledge": 8,
+      "stoic_fit": 4,
+      "red_flag_penalty": 7
+    },
+    "ce_extra_tags": [
+      "new_ceo"
+    ],
+    "key_change_event": "Q1 2026 results on May 7, 2026 and the May 22, 2026 shareholder vote on a potential 1-for-15, 1-for-20, or 1-for-25 reverse split are the near-term tests, while management is trying to shift from New Expensify migration to renewed growth during 2026.",
+    "why_misunderstood": "The market appears anchored to a busted 2021 IPO / subscale SaaS decline narrative, potentially overlooking that Expensify remains debt-free, FCF-positive, and has a completed product migration foundation, though growth proof is still limited.",
+    "next_90_day_tests": [
+      "Q1 2026 earnings on May 7, 2026: paid members should stabilize or grow sequentially from 650k, and revenue decline should not worsen.",
+      "May 22, 2026 annual meeting: confirm whether the reverse split proposal passes and whether management frames it as purely Nasdaq compliance or as part of a broader capital markets reset.",
+      "Track New Expensify adoption, Expensify Card interchange, travel bookings, and bring-your-own-card traction for evidence that 2026 sales/marketing spend is producing revenue rather than only lowering FCF."
+    ],
+    "key_risks": [
+      "Voting Trust and multi-class structure leave public shareholders with little practical governance influence.",
+      "Reverse split / Nasdaq minimum bid issue may reinforce microcap distress perception rather than trigger a re-rating.",
+      "Paid member declines and weak subscription growth could show that New Expensify migration is not translating into durable customer growth."
+    ],
+    "analyst_notes": "REJECT despite a plausible narrative-reset setup. Expensify is debt-free and still generates cash, but paid members have declined, FY25 revenue growth was only modest, and 2026 FCF guidance steps down as the company reinvests in sales, marketing, and AI. The clearest change events are Q1 results, the May 2026 reverse split vote, and the shift from migration to growth, but these are not high-quality catalysts yet. The thesis is wrong if paid members continue to fall, card/travel growth fails to offset subscription weakness, or the reverse split becomes the main story rather than a bridge to operating improvement."
+  },
+  "SNAP": {
+    "llm_scores": {
+      "quality": 6,
+      "misunderstanding": 7,
+      "change_event": 8,
+      "self_knowledge": 7,
+      "stoic_fit": 5,
+      "red_flag_penalty": 6
+    },
+    "ce_extra_tags": [
+      "activist_pressure_no_13D",
+      "cfo_transition",
+      "subsidiary_spinoff_optionality",
+      "named_cost_program",
+      "insider_rsu_selling_pattern",
+      "governance_dual_class_overhang",
+      "single_segment_disclosure"
+    ],
+    "key_change_event": "Snap announced a 16% workforce reduction in April 2026 targeting more than $500 million of annualized cost savings by the second half of 2026, alongside activist pressure from Irenic and a CFO transition effective May 2026.",
+    "why_misunderstood": "The market is anchored to Snap as a structurally subscale, money-losing social app with AR cash-burn baggage, while recent results and cost actions suggest a faster path toward EBITDA, FCF, and possibly GAAP profitability.",
+    "next_90_day_tests": [
+      "May 6, 2026 earnings: confirm Q1 revenue near $1.53 billion and adjusted EBITDA near $233 million, and assess whether guidance embeds real operating leverage rather than one-time cost timing.",
+      "Listen for management commitment to quantified 2H26 cost savings, SBC reduction, and whether Specs/AR investment is ring-fenced, reduced, spun off, or defended.",
+      "Track North America and Europe DAU/ARPU trends, Sponsored Snaps/Promoted Places adoption, and advertiser commentary on Snap\u2019s direct-response ad ROI versus Meta/TikTok."
+    ],
+    "key_risks": [
+      "Founder control and non-voting Class A structure limit shareholder ability to force governance, capital allocation, or portfolio changes.",
+      "Advertising remains the dominant revenue stream, leaving Snap exposed to macro ad softness, Meta/TikTok/YouTube competition, and advertiser ROI skepticism.",
+      "Cost cuts may boost near-term EBITDA but impair product velocity or user engagement, while Specs/AR could continue consuming capital without clear revenue evidence."
+    ],
+    "analyst_notes": "SNAP has a real change event: activist pressure, a 16% workforce reduction, $500M+ targeted annualized savings by 2H26, and a CFO transition in May 2026. The bull case is that the market still prices Snap as a permanently underearning social platform, while Q4 2025 showed positive net income, strong adjusted EBITDA, and FCF. However, Stoic fit is only moderate because the business is founder-controlled, ad-dependent, and less structurally predictable than Stoic\u2019s typical post-complexity or post-restructuring compounders. The thesis is wrong if Q1/Q2 guidance shows weak developed-market DAU or ARPU trends, cost savings are offset by reinvestment/SBC, or management refuses to address Specs/AR capital intensity.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 2,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 3
+    },
+    "ce_deep_dive_notes": "The specific event is a multi-pronged operational reset: Irenic Capital (2.5% economic stake, no formal 13D filed) publicly pressured Snap on March 31, 2026, triggering an April 15 announcement of 1,000 FTE cuts (16%), a >$500M annualized cost target by H2 2026, and a CFO departure (effective May 8); forced/motivated sellers include RSU-vesting employees facing continued dilution at depressed prices (CEO Spiegel sold 1M shares at $5.04 in April 2026, CTO Murphy sold 2M shares at $5.31 in February 2026), while the departing CFO executed monthly 10b5-1 plan sales through his exit date. The hard catalyst window is Q1 2026 earnings (April 30, 2026) as the first margin inflection data point, followed by the Specs Inc. consumer launch and potential minority investment close in H2 2026, both of which force re-rating of the Snapchat core vs. Specs SOTP narrative within the 12\u201318 month horizon."
+  },
+  "TTD": {
+    "llm_scores": {
+      "quality": 8,
+      "misunderstanding": 6,
+      "change_event": 6,
+      "self_knowledge": 7,
+      "stoic_fit": 5,
+      "red_flag_penalty": 3
+    },
+    "ce_extra_tags": [
+      "new_ceo"
+    ],
+    "key_change_event": "Q1 2026 earnings on May 7, 2026 and the 2026 permanent CFO search are the near-term proof points for whether Kokai, CTV, retail media, and CPG/auto recovery can reaccelerate growth after the 2025 slowdown.",
+    "why_misunderstood": "The stock is anchored to a stale but plausible narrative that the independent open-internet DSP model is structurally losing to Amazon, Google, and other walled gardens after growth deceleration and Kokai execution issues.",
+    "next_90_day_tests": [
+      "Q1 2026 revenue growth and Q2 guidance: confirm whether the implied ~10% Q1 growth trough is temporary or the new run-rate.",
+      "Management commentary on Kokai usage, client ROI, and advertiser migration from legacy workflows to prove platform upgrade is translating into spend, not just adoption.",
+      "Evidence of CTV, retail media, and large vertical recovery, especially CPG and auto, plus any update on the permanent CFO search."
+    ],
+    "key_risks": [
+      "Amazon, Google, Meta, and other walled gardens compress TTD's growth and take rate by bundling inventory, data, measurement, and commerce outcomes.",
+      "Kokai adoption may not translate into measurable revenue acceleration if advertisers remain cautious or if the platform transition continues to disrupt workflows.",
+      "Governance and compensation risk from founder influence, CFO transition optics, and high stock-based compensation relative to GAAP earnings."
+    ],
+    "analyst_notes": "TTD is a high-quality independent ad-tech platform with strong retention, significant FCF, and a credible strategic position in objective buy-side decisioning across CTV, retail media, data, and identity. The event is not a classic restructuring but a 2026 execution reset: Q1 earnings on May 7, 2026, Kokai proof points, CPG/auto recovery, and resolution of the permanent CFO search. The misunderstanding is that the market may be extrapolating 2025 growth deceleration and walled-garden pressure into permanent structural impairment, despite continued profitability and customer retention. The thesis is wrong if Q1/Q2 guidance confirms low-teens growth as the new normal, Kokai remains more narrative than revenue driver, or Amazon/Google continue to absorb incremental CTV and retail-media budgets."
+  },
+  "NCNO": {
+    "llm_scores": {
+      "quality": 7,
+      "misunderstanding": 7,
+      "change_event": 7,
+      "self_knowledge": 8,
+      "stoic_fit": 7,
+      "red_flag_penalty": 3
+    },
+    "ce_extra_tags": [
+      "activist-13d",
+      "cooperation-agreement",
+      "board-seat-for-activist",
+      "new-ceo-2025",
+      "new-cro-2026",
+      "workforce-reduction-7pct",
+      "named-restructuring-charges",
+      "debt-funded-buybacks",
+      "accelerated-share-repurchase",
+      "high-goodwill-balance",
+      "acquisition-integration-sandbox-banking",
+      "identity-ipaaS-optionalities"
+    ],
+    "key_change_event": "FY27 free cash flow inflection to $132-$137 million, driven by the substantially completed Q2 FY26 restructuring and reinforced by a $100 million ASR expected to settle in Q2 FY27.",
+    "why_misunderstood": "The market is still anchoring NCNO to a broken post-IPO fintech SaaS narrative with slow revenue growth, mortgage drag, and prior guidance disappointment, while ACV retention, international wins, margin expansion, and FCF conversion are improving.",
+    "next_90_day_tests": [
+      "Q1 FY27 results: subscription revenue must land at or above the $137-$139 million guide and show that new international wins are converting into recognized subscription revenue.",
+      "ACV and ACV net retention: confirm ACV remains on track for $662.5-$667.5 million in FY27 and net retention holds near or above the FY26 112% level.",
+      "FCF bridge: validate that restructuring savings are flowing through to non-GAAP operating income and cash flow rather than being offset by AI spend, services margin pressure, or higher interest expense."
+    ],
+    "key_risks": [
+      "Revenue growth remains stuck in high-single digits, causing the story to become margin-only with limited re-rating power.",
+      "Debt-funded buybacks reduce balance-sheet flexibility if bank IT spending weakens or implementations slip.",
+      "Competitive pressure from large core banking vendors, point-solution lenders, and internal bank technology teams limits pricing power and net retention."
+    ],
+    "analyst_notes": "NCNO is not a generic AI story; the investable setup is a vertical banking SaaS platform moving from broken-growth narrative to FCF and capital-return discipline. The specific event is the FY27 FCF inflection after the Q2 FY26 restructuring, plus the $100 million ASR settling in Q2 FY27. The misunderstanding is that investors still see a post-IPO fintech SaaS loser with mortgage drag, while ACV, retention, international enterprise wins, and operating margin are moving in the right direction. What proves this wrong is Q1/Q2 FY27 showing weak subscription conversion, ACV retention fading below 110%, or FCF guidance requiring working-capital help rather than durable operating leverage.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 1,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 3
+    },
+    "ce_deep_dive_notes": "The key change events are HMI Capital's October 2024 13D and February 2025 Cooperation Agreement securing a board seat, a 7% workforce and office-space reduction announced in May 2025 with $7.5\u20139.0M in restructuring charges, and a shift to a leveraged capital-return model via $200M of buyback authorization (including a $100M ASR) funded by a new $200M term loan. Forced or motivated sellers are primarily growth and quality investors rotating out as revenue growth slows, goodwill sits near 70% of assets, leverage rises, and multiple brokers cut targets, alongside steady programmatic insider selling. Hard-ish catalysts over the next 12\u201324 months include the full run-rate impact of the restructuring on FY2026\u20132027 margins and free cash flow, completion of the ASR and visible share-count reduction, and the expiry of HMI's standstill around the 2026 annual meeting, which could re-open the door to more aggressive activism if the valuation remains depressed."
+  },
+  "WEAV": {
+    "llm_scores": {
+      "quality": 7,
+      "misunderstanding": 7,
+      "change_event": 8,
+      "self_knowledge": 8,
+      "stoic_fit": 7,
+      "red_flag_penalty": 3
+    },
+    "ce_extra_tags": [
+      "activist_cooperation_agreement",
+      "engine_capital_board_seats",
+      "2717_partners_board_seats",
+      "finance_committee_formation",
+      "vc_overhang_clearing",
+      "fmr_liquidation_overhang",
+      "crosslink_distribution_overhang",
+      "cfo_transition_q1_2025",
+      "embedded_payments_hidden_value_unconfirmed",
+      "thin_coverage_5_analysts",
+      "ai_tuck_in_truelark"
+    ],
+    "key_change_event": "On March 30, 2026, WEAV entered a cooperation agreement with Engine Capital and 2717 Partners, added two independent directors, formed a Finance Committee, and committed to appointing a third independent software-operator director within the next several months.",
+    "why_misunderstood": "The market appears anchored to WEAV as a busted 2021 IPO SMB SaaS name with churn and limited profitability, while the company is showing durable vertical SaaS growth, positive free cash flow, margin expansion, and a governance/capital-allocation reset.",
+    "next_90_day_tests": [
+      "Q1 2026 earnings on April 30, 2026: confirm revenue growth remains near the FY26 guide trajectory and that non-GAAP operating income is positive.",
+      "Track whether NRR stabilizes from the 93% year-end 2025 level and whether GRR stops deteriorating.",
+      "Monitor execution of the activist cooperation agreement, including Finance Committee priorities and progress on appointing the third independent software-operator director."
+    ],
+    "key_risks": [
+      "Dollar-based net revenue retention fell to 93% in 2025, suggesting churn/contraction pressure that could overwhelm new-location growth.",
+      "SMB healthcare customers may remain price-sensitive, with month-to-month contracts creating higher churn risk in a weaker macro environment.",
+      "The TrueLark acquisition and AI workflow narrative may fail to convert into measurable revenue uplift, making the thesis look like generic AI optimism rather than a real product-led inflection."
+    ],
+    "analyst_notes": "WEAV is a plausible Stoic long candidate because it combines a real vertical SaaS niche, recurring revenue, positive free cash flow, and a dated governance catalyst from the March 2026 activist cooperation agreement. The market may still be treating the company like a busted 2021 IPO SMB software asset, despite 17% 2025 revenue growth, 72%+ gross margins, and improving profitability. The activist-backed Finance Committee and new board refresh create a concrete 12-24 month window for margin discipline, capital allocation review, and potential narrative reset. The thesis is wrong if NRR continues to deteriorate, TrueLark does not drive measurable product attach or retention improvement, or growth decelerates without further margin expansion.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 1,
+      "catalyst_clock_pts": 3,
+      "restructuring_pts": 1
+    },
+    "ce_deep_dive_notes": "The specific event is the March 28, 2026 cooperation agreement between Weave and activists Engine Capital + 2717 Partners, which mandates a Finance Committee (focused on capital allocation and shareholder value) and a multi-cycle structured board refresh with director seat rights through 2027; forced/motivated sellers were FMR LLC (exited from 12.5% to <1% between November 2025 and February 2026) and Crosslink Capital (distributed ~3.3M shares to LPs in December 2025), both of which created the price dislocation (-53% from 52-week high) that attracted the activists. The hard catalyst clock is the 2026 Annual Meeting proxy (est. Q2 2026) for the first director refresh vote, the Finance Committee's capital allocation mandate, and FY2026 operating income guidance ($8\u201312M non-GAAP) as a 12-month reporting milestone that either validates the turnaround or escalates activist demands."
+  },
+  "MOB": {
+    "llm_scores": {
+      "quality": 5,
+      "misunderstanding": 6,
+      "change_event": 7,
+      "self_knowledge": 6,
+      "stoic_fit": 4,
+      "red_flag_penalty": 5
+    },
+    "ce_extra_tags": [
+      "ads_to_ordinary_nasdaq_listing",
+      "reverse_split_1_for_275",
+      "program_of_record_exposure_DoW_249M",
+      "new_passive_13g_wexford",
+      "ceo_10b5_1_insider_selling_overhang",
+      "atm_facility_terminated",
+      "coverage_initiation_litchfield_hills",
+      "coverage_thinkequity",
+      "capital_efficiency_burn_reduction"
+    ],
+    "key_change_event": "On April 21, 2026, MOB announced $2.2M of new purchase orders tied to a U.S. Tier-1 drone customer\u2019s $249M Program of Record, with shipments commenced and expected to complete before year-end 2026.",
+    "why_misunderstood": "The stock is anchored to a microcap drone/AI-security and dilution narrative, while the potentially better reality is a debt-free, cash-rich supplier beginning to convert Tier-1 defense design wins into production orders.",
+    "next_90_day_tests": [
+      "Confirm additional follow-on purchase orders from the same U.S. Tier-1 Program of Record customer, ideally above the recent $2.2M order size or with clearer multi-year cadence.",
+      "Check whether H1 2026 revenue run-rate materially exceeds FY2025\u2019s $3.4M annual base and supports management\u2019s path toward a $12M annual cash-flow-positive run-rate.",
+      "Monitor cash burn and share count to verify the ATM termination was durable and that growth is not being funded through renewed dilution."
+    ],
+    "key_risks": [
+      "Customer and program concentration: the thesis depends heavily on one unnamed U.S. Tier-1 customer and its $249M Program of Record ramp.",
+      "Scale risk: FY2025 revenue was only about $3.4M, so even meaningful purchase orders may not yet prove a durable, repeatable revenue model.",
+      "Dilution and warrant overhang: the cash balance was strengthened by warrant exercises and equity capital, and future funding needs could re-emerge if orders slip or burn rises."
+    ],
+    "analyst_notes": "MOB has a real, specific catalyst in the 2026 Program of Record production ramp, with $2.2M of new orders scheduled for delivery before year-end 2026. The quality case is credible but still unproven: embedded defense-drone datalinks and cybersecurity could be sticky, but the company is not yet scaled and recurring software revenue is not obvious in reported numbers. The misunderstanding is that investors may dismiss it as a promotional microcap drone/AI story despite real Tier-1 production traction and an improved balance sheet. What proves this wrong is simple: no sequential order acceleration, H1 2026 revenue failing to step up, resumed dilution, or evidence that the Tier-1 program does not translate into recurring production demand.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 2,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 2
+    },
+    "ce_deep_dive_notes": "The core change event for MOB is the December 8, 2025 termination of its ADS program, 1-for-275 reverse split, and transition to directly listed ordinary shares on Nasdaq, which removed structural impediments to institutional and index ownership while leaving the company over-capitalized relative to its current revenue base. Around this event, CEO-led 10b5-1 Form 144 programs and mechanical ADS-related selling created a significant but time-limited supply overhang that can clear as 2025\u2013early-2026 insider and ATM activity rolls off. The forward catalyst clock is driven by the structural listing change plus execution on a $249M U.S. Department of Defense Program of Record and related $2.2M of new 2026 deliveries, with quarterly earnings, potential index/ETF inclusion, and expanding analyst coverage over the next 12\u201324 months forcing price discovery as the business mix shifts toward higher-margin defense and cybersecurity revenue."
+  },
+  "VERX": {
+    "llm_scores": {
+      "quality": 8,
+      "misunderstanding": 6,
+      "change_event": 8,
+      "self_knowledge": 8,
+      "stoic_fit": 7,
+      "red_flag_penalty": 3
+    },
+    "ce_extra_tags": [
+      "CEO_TRANSITION",
+      "FOUNDER_SELLING_OVERHANG",
+      "CLASS_B_CONVERSION_RISK",
+      "CONSENSUS_DOWNGRADE_CYCLE",
+      "E_INVOICING_MANDATE_TAILWIND",
+      "TENSILE_EXIT_FILING",
+      "NO_ACTIVIST",
+      "NO_RESTRUCTURING_PROGRAM",
+      "DUAL_CLASS_STRUCTURE"
+    ],
+    "key_change_event": "New CEO Christopher Young took over in November 2025, with 2026 serving as the first full-year execution test as France's September 2026 e-invoicing mandate and Germany's phased 2027-2028 mandate begin to create demand for Vertex/ecosio.",
+    "why_misunderstood": "The stock is anchored to slowing NRR, lower FCF conversion, and skepticism that AI/e-invoicing investments will offset softer expansion, while the underlying business remains a sticky, mission-critical indirect-tax platform with cloud and regulatory tailwinds.",
+    "next_90_day_tests": [
+      "Q1 2026 results: revenue versus the $193.5M-$196.5M guide and adjusted EBITDA versus the $40.5M-$43.5M guide.",
+      "NRR and GRR stabilization: NRR needs to stop drifting down from 105% and GRR should remain around the mid-90s.",
+      "E-invoicing proof points: disclosed ecosio wins, France/Germany pipeline commentary, and evidence that e-invoicing is attaching to existing enterprise tax customers."
+    ],
+    "key_risks": [
+      "NRR continues to compress, showing that price, usage, cloud migration, and cross-sell are not offsetting churn or slower customer expansion.",
+      "E-invoicing and AI products prove more services-heavy, competitive, or slower to monetize than management expects.",
+      "FCF conversion remains weak because capex, capitalized software, integration costs, and growth investment consume the EBITDA improvement."
+    ],
+    "analyst_notes": "VERX is a good but not screamingly cheap Stoic candidate: the business has clear category leadership, sticky recurring revenue, and a real 2026-2027 catalyst from new leadership plus European e-invoicing mandates. The misunderstanding is that investors may be over-anchored to slowing NRR and near-term FCF degradation while underweighting the regulatory trigger and the ecosio cross-sell opportunity. The key event is Chris Young's first full year as CEO, where management must prove that cloud, e-invoicing, Smart Categorization, and ERP migrations can reaccelerate ARR while expanding adjusted EBITDA. The thesis is wrong if NRR keeps falling, e-invoicing does not show visible bookings traction, or FCF fails to recover despite higher EBITDA.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 1,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 1
+    },
+    "ce_deep_dive_notes": "The specific event is a founder-era CEO retirement (DeStefano, Nov 10, 2025) replaced by an outsider CEO (Christopher Young, ex-Microsoft) who inherited deteriorating KPIs (NRR compression, elevated small-account churn, true-up revenue headwind of ~$10M) and triggered a 13% one-day stock drop and a wall of analyst price target cuts post-Q4 2025 (consensus fell from ~$42 to ~$19 avg in 3 months). Forced/motivated sellers include: (1) founder Jeffrey Westphal trusts, which sold ~$115M at $38 in June 2025 and now have ~82M Class B shares that auto-convert on transfer, creating persistent dilution risk as the stock recovers; (2) the DeStefano estate, which sold ~$17.7M at $37.41 in May 2025; and (3) Tensile Capital, which fully exited its >5% passive stake by March 31, 2026 as an explicit 'exit filing.' The hard catalyst clock is the new CEO's first strategic update (expected H1 2026) combined with European e-invoicing mandate waves (Belgium live January 2026; Germany, France, Poland mandates in H2 2026), which force consensus re-evaluation of the e-invoicing segment's growth trajectory and potential for a segment-level SOTP re-rating within 12\u201318 months."
+  },
+  "WEST": {
+    "llm_scores": {
+      "quality": 6.5,
+      "misunderstanding": 6.5,
+      "change_event": 7.0,
+      "self_knowledge": 7.5,
+      "stoic_fit": 6.5,
+      "red_flag_penalty": 5.0
+    },
+    "ce_extra_tags": [
+      "SPAC-resale-overhang-89.9M",
+      "ATM-5M-shares",
+      "Conway-RTD-mega-plant-315M-capex",
+      "Conway-scale-up-cost-drag",
+      "segment-EBITDA-underearning",
+      "HF-Capital-board-seat",
+      "Southeastern-selling-13G",
+      "insider-net-buying",
+      "plant-closures-Concord-NC-Richmond-CA",
+      "restructuring-and-integration-expense"
+    ],
+    "key_change_event": "The Conway extract and ready-to-drink facility became fully operational in 2025, and management\u2019s 2026 guide calls for $90-$100 million of consolidated adjusted EBITDA, with the next proof point at Q1 2026 earnings on May 7, 2026.",
+    "why_misunderstood": "The stock is likely anchored to a de-SPAC, levered, GAAP-loss coffee processor narrative, while the bull case is that Conway shifts the business from investment/start-up drag to scaled beverage-solutions EBITDA growth.",
+    "next_90_day_tests": [
+      "Q1 2026 results on May 7, 2026: confirm whether consolidated adjusted EBITDA is tracking toward the $90-$100 million 2026 guide.",
+      "Check whether Conway scale-up costs continue to fall and whether Beverage Solutions margin expands as RTD/extract volume ramps.",
+      "Listen for disclosure on the customer impacted by coffee-industry consolidation and whether single-serve cup commitments are retained, lost, or replaced."
+    ],
+    "key_risks": [
+      "Secured net leverage remains elevated at 3.85x and the company is still GAAP loss-making, so any EBITDA miss could pressure equity value and covenant flexibility.",
+      "Customer concentration and limited contractual purchase obligations could make 2025 volume growth less durable than headline revenue suggests.",
+      "A meaningful part of revenue growth reflects commodity price/tariff pass-through and SS&T green coffee pricing, which may not translate into durable margin expansion."
+    ],
+    "analyst_notes": "WEST is a legitimate event-driven operational improvement candidate: the Conway RTD/extract facility is now operational, and management is guiding to a 2026 adjusted EBITDA step-up after years of investment drag. The misunderstanding is credible because the market may still treat WEST as a de-SPAC, levered, GAAP-loss coffee processor rather than an increasingly scaled beverage-solutions supplier. This is underwritable through customer, competitor, former-employee, and plant-ramp diligence. The thesis is wrong if Q1/Q2 2026 fail to show EBITDA progress, Conway costs do not fade, leverage remains stuck near 4x, or the customer consolidation issue causes volume losses that offset RTD/extract growth.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 2,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 2
+    },
+    "ce_deep_dive_notes": "WEST's key change event is the ramp of its $315M Conway extract/RTD facility, which is currently depressing GAAP earnings via pre-production and scale-up costs but underpins management's guidance for 29\u201344% EBITDA growth in 2026 as the asset transitions from drag to contributor. Legacy SPAC/PIPE and institutional holders registered on an 89.9M-share resale shelf, plus 13G reductions by Southeastern Asset Management, create ongoing technical overhang and motivated selling, while insiders and sponsor-aligned holders (Ford family, Sowell, HF) are net buyers and HF Capital has added an Audit & Finance board seat. The hard-ish catalyst clock is the 2025\u20132026 earnings path versus the explicit EBITDA ramp: as Conway utilization and segment EBITDA inflect and prior plant closures and restructuring charges roll off, the business could look like a higher-margin, under-levered beverage-solutions platform rather than a capital-intensive, loss-making SPAC orphan."
+  },
+  "REAL": {
+    "llm_scores": {
+      "quality": 6.5,
+      "misunderstanding": 7.0,
+      "change_event": 7.5,
+      "self_knowledge": 8.0,
+      "stoic_fit": 6.5,
+      "red_flag_penalty": 4.5
+    },
+    "ce_extra_tags": [
+      "ceo_change_oct2024",
+      "cro_hire_dec2025",
+      "debt_exchange_overhang_clearing",
+      "legacy_sec_charges_oct2024",
+      "insider_net_seller",
+      "no_activist_13d",
+      "warrant_liability_noise_masking_ops",
+      "single_segment_no_sotp"
+    ],
+    "key_change_event": "FY26 execution against the February 26, 2026 guide for $2.39-$2.45B GMV, $765-$780M revenue, and $57-$65M adjusted EBITDA, with quarterly proof points beginning in Q1 2026.",
+    "why_misunderstood": "The stock is still anchored to its IPO-era narrative as an unprofitable, cash-burning luxury resale marketplace despite evidence of repeat supply/demand, positive adjusted EBITDA, and early free cash flow conversion.",
+    "next_90_day_tests": [
+      "Q1 2026 results must hit or exceed the guided $585-$600M GMV, $185-$189M revenue, and $11-$13M adjusted EBITDA range.",
+      "Track whether consignment revenue growth and sell-through remain strong without relying disproportionately on lower-margin direct revenue.",
+      "Watch cash flow, capex, and working capital to confirm that adjusted EBITDA is translating into durable free cash flow rather than only non-GAAP profitability."
+    ],
+    "key_risks": [
+      "Luxury resale supply can weaken if consumers feel less pressure to consign or if new luxury discounting compresses resale pricing.",
+      "Authentication failures, counterfeit disputes, or trust erosion could impair the core value proposition.",
+      "Convertible notes, warrants, stockholders' deficit, and GAAP losses create dilution and capital-structure overhang even if operating results improve."
+    ],
+    "analyst_notes": "REAL is a plausible narrative-reset long, but not a clean high-quality compounder. The company has a credible category leadership position in authenticated luxury resale, strong repeat buyer/consignor behavior, and a clear FY26 margin inflection catalyst under Rati Sahi Levesque. The market may still underwrite it as an IPO-era cash-burn marketplace, while the numbers now show improving adjusted EBITDA and early positive free cash flow. What would prove the thesis wrong is a miss versus Q1/FY26 guidance, deterioration in consignment supply or sell-through, or evidence that free cash flow cannot scale because logistics, authentication, marketing, or dilution absorb the operating leverage.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 1,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 2
+    },
+    "ce_deep_dive_notes": "The specific mispricing event is the combination of a third CEO change in 2.5 years (Oct 2024, Levesque installed) plus the staged clearing of the 2028 convertible debt overhang (~$190M exchanged to 2031 notes through Feb\u2013Aug 2025, <$50M remaining) which had suppressed equity multiples and created forced/motivated selling pressure from convertible arb holders; the hard catalyst clock is the anticipated full extinguishment of remaining 2028 notes within the next 12 months and formal 2026 guidance delivery post the March 2026 leadership rebuild (new CRO from Square, new CPO from Walmart/Sephora, new board member from Fanatics), at which point the equity market would need to re-rate the first-ever fully profitable operating year ($42M Adj. EBITDA in 2025, positive FCF) against a cleaned balance sheet \u2014 but the thesis is meaningfully weakened by zero insider buying, no activist 13D, no formal restructuring program with named targets, and no decomposable SOTP."
+  },
+  "RENT": {
+    "llm_scores": {
+      "quality": 5,
+      "misunderstanding": 6,
+      "change_event": 8,
+      "self_knowledge": 8,
+      "stoic_fit": 5,
+      "red_flag_penalty": 7
+    },
+    "ce_extra_tags": [
+      "post-recap-equity-overhang",
+      "PE-controlled-86pct",
+      "no-sellside-coverage",
+      "material-weakness-disclosed",
+      "nasdaq-audit-noncompliance",
+      "first-GAAP-profit-unpriced",
+      "nascent-B2B-marketplace-unmodeled",
+      "bain-capital-exit-confirmed",
+      "shares-outstanding-up-739pct",
+      "founder-mode-CEO-consolidation"
+    ],
+    "key_change_event": "On October 28, 2025, RENT completed a recapitalization that reduced debt and extended maturity to October 2029, followed by Dhiren Fonseca serving as Executive Chairman since October 2025 and disclosed March 9, 2026, with FY26 double-digit revenue growth guidance as the 12-month proof point.",
+    "why_misunderstood": "The market is anchored to a broken 2021 IPO and near-distress fashion-rental narrative, while the company now has visible subscriber growth, improved customer satisfaction, and a recapitalized balance sheet.",
+    "next_90_day_tests": [
+      "Q1 FY26 revenue lands within or above the $85M-$87M guide without a worse-than-guided adjusted EBITDA margin of -5% to -7%.",
+      "Active subscriber growth continues sequentially after the large FY25 inventory investment rather than reverting once promotional or novelty benefits fade.",
+      "Management shows evidence that marketplace, add-ons, advertising, or B2B dry cleaning can increase revenue per subscriber without further pressuring gross margin."
+    ],
+    "key_risks": [
+      "Balance-sheet risk remains high despite recapitalization, with $156.6M of long-term debt, limited liquidity, and no remaining borrowing availability.",
+      "The business may remain structurally cash-consumptive because growth requires inventory purchases, shipping, fulfillment, cleaning, and reverse logistics.",
+      "Nuuly and other rental or resale competitors may continue taking share with better parent-company sourcing economics and larger subscriber scale."
+    ],
+    "analyst_notes": "RENT has a real and datable change event: the October 2025 recapitalization, new Executive Chairman role, and FY26 guidance create a tangible 12-month setup. The misunderstanding is that investors may still view the company as a failed 2021 IPO and delisting-risk microcap, while recent subscriber growth and Q4 revenue acceleration suggest the customer proposition is not dead. However, this is not a Stoic-quality compounder today because the operating model is capital-intensive, gross margin compressed in FY25, and free cash flow remains negative after inventory investment. The thesis is wrong if Q1/Q2 subscriber growth stalls, gross margin fails to recover, or the recapitalized balance sheet simply buys time without proving sustainable cash generation.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 2,
+      "catalyst_clock_pts": 2,
+      "restructuring_pts": 2
+    },
+    "ce_deep_dive_notes": "The specific mispricing event is RTR's October 28, 2025 debt-for-equity recapitalization ($240M debt eliminated, $120M remaining at 2029 maturity) that transformed a near-bankrupt company into a GAAP-profitable one growing 20% YoY \u2014 but the market is still applying a distressed discount (P/E ~2.6x) due to zero sell-side coverage and residual perception overhang from the pre-recap era. Forced/motivated sellers are the PE trio (APS, STORY3, Nexus) who now hold 86% of equity at a $4.08 entry price with no disclosed lock-up, alongside legacy VC holders like Bain Capital which already fully exited in December 2025 (0 shares per 13G/A filed February 2026), creating a cleaner but concentrated float; additionally, 739% share dilution from the recap has suppressed institutional appetite. The hard catalyst clock is the combination of consecutive strong earnings prints forcing narrative reset (Q1 FY2026 guidance of $85\u201387M, +22\u201325% YoY) plus a mandatory Nasdaq audit committee cure deadline at the 2026 annual meeting (summer 2026) which will either legitimize the governance structure or force a delisting disclosure \u2014 both events compress the price discovery window to 6\u201312 months."
+  },
+  "SFIX": {
+    "llm_scores": {
+      "quality": 5,
+      "misunderstanding": 6,
+      "change_event": 6,
+      "self_knowledge": 8,
+      "stoic_fit": 5,
+      "red_flag_penalty": 4
+    },
+    "ce_extra_tags": [],
+    "key_change_event": "FY26 turnaround validation: after Q2 FY26 revenue growth, positive FCF, and March-April 2026 buyback resumption, the next 12 months need to show active-client stabilization and sustained positive FCF.",
+    "why_misunderstood": "The stock is anchored to a stale post-COVID subscription-box decline narrative, while recent results show revenue per client, profitability, FCF, and capital return improving despite continued client attrition.",
+    "next_90_day_tests": [
+      "Q3 FY26 results: revenue must land within or above the $330M-$335M guide while adjusted EBITDA remains positive.",
+      "Active clients: sequential decline should narrow materially from Q2's 0.8% QoQ drop, with revenue per active client still growing.",
+      "Buyback execution: confirm whether management continues repurchases after the initial 4.5M shares bought between March 17 and April 1, 2026."
+    ],
+    "key_risks": [
+      "Active clients continue declining, proving the model is harvesting existing customers rather than rebuilding demand.",
+      "Apparel retail competition and discretionary pressure force higher promotions or advertising, compressing gross margin and FCF.",
+      "The turnaround depends on revenue per client and buybacks rather than a durable customer acquisition engine."
+    ],
+    "analyst_notes": "SFIX is a plausible but lower-quality turnaround candidate: Q2 FY26 showed 9.4% revenue growth, positive FCF, no debt, and a resumed buyback, which directly challenges the terminal-decline narrative. The specific change event is FY26 proof of sustainable growth and FCF, not an AI pivot or vague brand refresh. The market may be missing that higher revenue per active client and better execution can support profitability even before active clients stabilize. The thesis breaks if active-client losses remain high, advertising must rise materially to generate growth, or gross margin deteriorates as the company chases revenue."
+  },
+  "IAC": {
+    "llm_scores": {
+      "quality": 6,
+      "misunderstanding": 8,
+      "change_event": 8,
+      "self_knowledge": 7,
+      "stoic_fit": 8,
+      "red_flag_penalty": 4
+    },
+    "ce_extra_tags": [
+      "SOTP_discount",
+      "holding_company_complexity",
+      "serial_spinoff_history",
+      "CEO_transition",
+      "asset_sale_in_progress",
+      "spin_off_completed",
+      "passive_activist_accumulation",
+      "debt_refinancing",
+      "search_segment_structural_decline",
+      "index_rebalancing_overhang"
+    ],
+    "key_change_event": "After the April 1, 2025 Angi spin-off and March 16, 2026 Care.com sale, IAC's May 5, 2026 Q1 earnings should begin to test whether the simplified People Inc. + MGM + capital allocation story is visible in continuing operations.",
+    "why_misunderstood": "The stock is still anchored to a stale messy-holdco narrative around Angi, Care.com, Search decline, print decline, and the 2021 Meredith acquisition, even though the remaining company is materially cleaner and People Inc. digital is growing.",
+    "next_90_day_tests": [
+      "Q1 2026 earnings on May 5: confirm clean continuing-operations revenue/EBITDA bridge after Care.com discontinued operations and Angi separation.",
+      "People Inc. Digital: verify continued advertising, performance marketing, and licensing growth, not just one-time Q4 strength.",
+      "Capital allocation: monitor whether IAC continues repurchases, adds to or monetizes MGM, or announces another simplification step."
+    ],
+    "key_risks": [
+      "People Inc. digital growth could slow if AI search and platform changes reduce publisher traffic or referral economics.",
+      "Print and Search declines may offset digital gains faster than cost actions can protect EBITDA.",
+      "Governance and holding-company discount may persist because Barry Diller retains significant influence and value realization depends on management-led portfolio actions."
+    ],
+    "analyst_notes": "IAC is not a classic high-quality operating compounder, but it is a credible Stoic-style post-complexity setup. The dated events are real: Angi was spun off, Care.com was sold, financials were recast, and the next earnings cycle should show the cleaner base. The misunderstanding is that investors may still view IAC as an opaque internet/media holdco with melting assets, while the current debate is increasingly about People Inc. digital durability, MGM value, and capital return. The thesis is wrong if People Inc. digital growth rolls over, AI/platform changes impair traffic monetization, or management fails to translate simplification into per-share value.",
+    "ce_sub_metrics": {
+      "hidden_value_pts": 3,
+      "catalyst_clock_pts": 3,
+      "restructuring_pts": 2
+    },
+    "ce_deep_dive_notes": "The specific mispricing event is a post-ANGI-spinoff holding company discount of ~50%: IAC's MGM stake (~$2.5B at current prices) plus ~$960M HoldCo cash plus incoming $320M Care.com proceeds nearly equals the entire market cap, implying near-zero value for People Inc. (generating ~$1.1B digital revenue and $360M+ EBITDA). Forced/motivated sellers include index funds rebalancing after ANGI spin (FTSE Russell rebalanced April 1, 2025), legacy Levin-era holders exiting post-CEO transition, and the Search segment's structural 41\u201345% revenue decline triggering downgrade-driven selling. The hard catalyst is the Care.com $320M close expected H1 2026 (capital redeployment decision), compressing share count via confirmed $337M+ buyback program in 2025, and Barry Diller's explicit 30-year template of spinning out the 'next' asset \u2014 with People Inc. the logical candidate \u2014 creating a 12\u201324 month spin/separation optionality window."
+  },
+  "PAYO": {
+    "ce_sub_metrics": {
+      "hidden_value_pts": 3,
+      "catalyst_clock_pts": 3,
+      "restructuring_pts": 2
+    },
+    "ce_extra_tags": [
+      "ACTIVIST_13D_FILED",
+      "SALE_PROCESS_LIVE",
+      "CHANGE_IN_CONTROL_SEVERANCE_ADOPTED",
+      "OCC_BANK_CHARTER_PENDING",
+      "RBI_LICENSE_IN-PRINCIPLE",
+      "SPAC_OVERHANG_DRAINING",
+      "B2B_SOTP_DISCOUNT",
+      "FLOAT_VALUE_MISPRICED",
+      "WORKFORCE_REDUCTION_DEC2025"
+    ],
+    "ce_deep_dive_notes": "The specific event is a parallel multi-track M&A/strategic process: Payoneer retained advisors and contacted acquirers in May 2025 while simultaneously adopting a Change in Control Severance Plan (November 28, 2025) and having an original SPAC-era insider (Arthur Dantchik, SIG/Susquehanna) convert to a 13D filing at 6.3% in December 2025 \u2014 a trifecta signaling imminent transactional resolution. Forced and motivated sellers include legacy SPAC-era holders (TCV sold $77.4M block at $10.32 in November 2024, Temasek cut 32% of stake, Vanguard fully exited in March 2026), all sitting on losses relative to $10 SPAC NAV against a current price of ~$5.12. The hard catalyst clock runs on at least two tracks: the May 7, 2026 Q1 earnings print \u2014 the first test of management's 2x EBITDA guidance inflection \u2014 and the OCC national trust bank charter decision (typically 12\u201318 months post-February 24, 2026 filing), either of which forces market re-pricing of the stablecoin/banking optionality and B2B segment premium that consensus currently ignores."
+  }
+}

@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sp-score"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27",
+    "tenacity>=8.2",
+    "polars>=1.0",
+    "duckdb>=1.0",
+    "lancedb>=0.12",
+    "pydantic>=2.7",
+    "pydantic-ai>=1.85",
+    "loguru>=0.7",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "fredapi>=0.5",
+    "litellm>=1.40",
+    "streamlit>=1.35",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "yfinance>=0.2",
+    "python-dotenv>=1.0",
+    "python-docx>=1.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "pytest-env>=1.1",
+    "ruff>=0.4",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sp_score"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+env = ["SP_MODE=research"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

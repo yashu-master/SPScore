@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c ' *)",
+      "Bash(uv run python -c ' *)",
+      "Bash(uv run *)",
+      "Bash(echo \"PID: $!\")"
+    ]
+  }
+}

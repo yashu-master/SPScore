@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+.env
+
+# uv
+.uv/
+
+# Data — local DB and raw downloads
+data/*.duckdb
+data/*.parquet
+data/*.csv
+
+# Word temp files
+~$*.docx
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Secrets
+*.env
+.env.*
